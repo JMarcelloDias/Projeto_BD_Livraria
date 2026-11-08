@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="2.1"
+    xmlns="https://xmlns.jcp.org/xml/ns/persistence"
+    xmlns:xsi="https://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
+
+    <persistence-unit name="livrariaPU" transaction-type="RESOURCE_LOCAL">
+        <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+
+        <!-- Liste todas as classes @Entity aqui -->
+        <class>br.edu.ucsal.livraria.model.Pessoa</class>
+        <class>br.edu.ucsal.livraria.model.Cliente</class>
+        <class>br.edu.ucsal.livraria.model.Funcionario</class>
+        <class>br.edu.ucsal.livraria.model.Livro</class>
+        <class>br.edu.ucsal.livraria.model.DetalheLivro</class>
+        <class>br.edu.ucsal.livraria.model.Autor</class>
+        <class>br.edu.ucsal.livraria.model.Categoria</class>
+        <class>br.edu.ucsal.livraria.model.Loja</class>
+        <class>br.edu.ucsal.livraria.model.Venda</class>
+        <class>br.edu.ucsal.livraria.model.ItemVenda</class>
+
+        <properties>
+            <property name="javax.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
+            <property name="javax.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/livraria_oltp?createDatabaseIfNotExist=true&amp;useTimezone=true&amp;serverTimezone=UTC"/>
+            <property name="javax.persistence.jdbc.user" value="root"/>
+            <property name="javax.persistence.jdbc.password" value="root"/>
+
+            <property name="hibernate.dialect" value="org.hibernate.dialect.MySQL57Dialect"/>
+            <property name="hibernate.hbm2ddl.auto" value="update"/>
+            <property name="hibernate.show_sql" value="true"/>
+            <property name="hibernate.format_sql" value="true"/>
+        </properties>
+    </persistence-unit>
+</persistence>
