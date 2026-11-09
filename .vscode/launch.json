@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MenuConsole",
+            "request": "launch",
+            "mainClass": "br.edu.ucsal.livraria.view.MenuConsole",
+            "projectName": "livraria-bd2",
+            "vmArgs": "--add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.util=ALL-UNNAMED"
+        }
+    ]
+}
