@@ -11,7 +11,7 @@
         <!-- Descomentar a medida que as classes forem criadas -->
         <class>br.edu.ucsal.livraria.model.Pessoa</class>
         <class>br.edu.ucsal.livraria.model.Cliente</class>
-        <!-- <class>br.edu.ucsal.livraria.model.Funcionario</class> -->
+        <class>br.edu.ucsal.livraria.model.Funcionario</class>
         <class>br.edu.ucsal.livraria.model.Livro</class>
         <!-- <class>br.edu.ucsal.livraria.model.DetalheLivro</class> -->
         <!-- <class>br.edu.ucsal.livraria.model.Autor</class> -->
