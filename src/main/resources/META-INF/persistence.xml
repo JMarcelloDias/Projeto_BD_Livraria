@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<persistence version="2.0"
-    xmlns="https://xmlns.jcp.org/xml/ns/persistence"
-    xmlns:xsi="https://www.w3.org/2001/XMLSchema-instance"
+<persistence version="2.1"
+    xmlns="http://xmlns.jcp.org/xml/ns/persistence"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
 
     <persistence-unit name="livrariaPU" transaction-type="RESOURCE_LOCAL">
@@ -11,7 +11,7 @@
         <!-- Descomentar a medida que as classes forem criadas -->
         <class>br.edu.ucsal.livraria.model.Pessoa</class>
         <class>br.edu.ucsal.livraria.model.Cliente</class>
-        <!-- <class>br.edu.ucsal.livraria.model.Funcionario</class> -->
+        <class>br.edu.ucsal.livraria.model.Funcionario</class>
         <class>br.edu.ucsal.livraria.model.Livro</class>
         <!-- <class>br.edu.ucsal.livraria.model.DetalheLivro</class> -->
         <!-- <class>br.edu.ucsal.livraria.model.Autor</class> -->
@@ -33,8 +33,9 @@
             <property name="javax.persistence.jdbc.user" value="postgres"/>
             <property name="javax.persistence.jdbc.password" value="postgre"/>
 
-            <property name="hibernate.dialect" value="org.hibernate.dialect.MySQL57Dialect"/>
-            <property name="hibernate.hbm2ddl.auto" value="update"/>
+            <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQL95Dialect"/>
+            <!-- O schema é criado pelo sql/01_ddl_oltp.sql; o Hibernate só confere se as entidades batem com ele -->
+            <property name="hibernate.hbm2ddl.auto" value="validate"/>
             <property name="hibernate.show_sql" value="true"/>
             <property name="hibernate.format_sql" value="true"/>
         </properties>
