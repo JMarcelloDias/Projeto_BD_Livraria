@@ -34,7 +34,8 @@
             <property name="javax.persistence.jdbc.password" value="postgre"/>
 
             <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQL95Dialect"/>
-            <property name="hibernate.hbm2ddl.auto" value="update"/>
+            <!-- O schema é criado pelo sql/01_ddl_oltp.sql; o Hibernate só confere se as entidades batem com ele -->
+            <property name="hibernate.hbm2ddl.auto" value="validate"/>
             <property name="hibernate.show_sql" value="true"/>
             <property name="hibernate.format_sql" value="true"/>
         </properties>
