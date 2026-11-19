@@ -30,7 +30,7 @@ public class Livro {
     @Column(name = "estoque_atual", nullable = false)
     private Integer estoqueAtual;
 
-    // uma categoria pode ter vários livros mas um livro só pode ter uma categoria
+    // uma categoria pode ter vários livros mas um livro só pode ter uma categoria (categoria é obrigatória)
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "categoria_id", nullable = false)
     private Categoria categoria;
@@ -52,12 +52,13 @@ public class Livro {
 
     public Livro() {}
 
-    public Livro(String isbn, String titulo, String editora, BigDecimal precoCapa, Integer estoqueAtual) {
+    public Livro(String isbn, String titulo, String editora, BigDecimal precoCapa, Integer estoqueAtual, Categoria categoria) {
         this.isbn = isbn;
         this.titulo = titulo;
         this.editora = editora;
         this.precoCapa = precoCapa;
         this.estoqueAtual = estoqueAtual;
+        this.categoria = categoria;
     }
 
     // define o detalhe do livro e garante que o detalhe tenha o livro associado
