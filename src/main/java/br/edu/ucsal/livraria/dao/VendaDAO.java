@@ -57,7 +57,7 @@ public class VendaDAO extends GenericDAO<Venda, Long> {
         }
     }
 
-    // JPQL - NamedQuery com GROUP BY e HAVING
+    // [JPQL 1] - NamedQuery com GROUP BY e HAVING
     // essa consulta retorna o total gasto por cada cliente que gastou acima de um valor mínimo especificado ordenando os resultados pelo total gasto em ordem decrescente
     public List<Object[]> buscarTotalVendasPorClienteComHaving(BigDecimal valorMinimo) {
         EntityManager em = JPAUtil.getEntityManager();
@@ -70,7 +70,7 @@ public class VendaDAO extends GenericDAO<Venda, Long> {
         }
     }
 
-    // JPQL -  Consulta com JOIN FETCH para evitar o problema N+1
+    // [JPQL 2] - Consulta com JOIN FETCH para evitar o problema N+1
     // essa consulta retorna uma lista de vendas com seus itens, clientes, lojas e funcionários carregados em uma única consulta evitando múltiplas consultas adicionais para cada venda
     public List<Venda> buscarVendasComItensJoinFetch(int limite) {
         EntityManager em = JPAUtil.getEntityManager();
@@ -90,7 +90,7 @@ public class VendaDAO extends GenericDAO<Venda, Long> {
         }
     }
 
-    // JPQL - retorna o faturamento por loja e por tipo de canal(online ou fisica)
+    // [JPQL 3] - retorna o faturamento por loja e por tipo de canal(online ou fisica)
     public List<Object[]> buscarFaturamentoPorLojaECanal() {
         EntityManager em = JPAUtil.getEntityManager();
         try {
@@ -108,7 +108,7 @@ public class VendaDAO extends GenericDAO<Venda, Long> {
         }
     }
 
-    // JPQL - retorna as vendas realizadas em um período de datas enviado
+    // [JPQL 7] - retorna as vendas realizadas em um período de datas enviado
     public List<Object[]> buscarVendasPorPeriodo(Date dataInicio, Date dataFim) {
         EntityManager em = JPAUtil.getEntityManager();
         try {
@@ -130,7 +130,7 @@ public class VendaDAO extends GenericDAO<Venda, Long> {
         }
     }
 
-    // JPQL - retorna o desempenho dos funcionários e o total vendido por cada um agrupando por funcionário e loja
+    // [JPQL 9] - retorna o desempenho dos funcionários e o total vendido por cada um agrupando por funcionário e loja
     public List<Object[]> buscarDesempenhoFuncionarios() {
         EntityManager em = JPAUtil.getEntityManager();
         try {
@@ -149,7 +149,7 @@ public class VendaDAO extends GenericDAO<Venda, Long> {
         }
     }
 
-    // JPQL - retorna as vendas agrupadas pela forma de pagamento e o Estado(UF) do cliente
+    // [JPQL 10] - retorna as vendas agrupadas pela forma de pagamento e o Estado(UF) do cliente
     public List<Object[]> buscarResumoPorFormaPagamentoEUf() {
         EntityManager em = JPAUtil.getEntityManager();
         try {
