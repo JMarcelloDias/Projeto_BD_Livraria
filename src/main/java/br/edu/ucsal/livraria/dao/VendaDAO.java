@@ -166,7 +166,8 @@ public class VendaDAO extends GenericDAO<Venda, Long> {
         }
     }
 
-    // Criteria API 2 - Filtro dinâmico de Vendas por TipoCanal, FormaPagamento, UF e datas
+    // Criteria API 2 
+    // essa criteria permite buscar vendas com base em múltiplos critérios opcionais, incluindo o tipo de canal da loja, a forma de pagamento, o estado do cliente e um intervalo de datas. A consulta é construída dinamicamente com base nos parâmetros fornecidos.
     public List<Venda> buscarVendasComFiltroDinamicoCriteria(
             TipoCanal tipoCanal,
             FormaPagamento formaPagamento,
@@ -222,7 +223,8 @@ public class VendaDAO extends GenericDAO<Venda, Long> {
         }
     }
 
-    // Criteria API 3 - Filtro dinâmico de Clientes por nome, cidade, UF e histórico de compras
+    // Criteria API 3
+    // essa criteria permite buscar clientes com base em múltiplos critérios opcionais, incluindo nome parcial, cidade parcial, estado (UF) e se o cliente possui histórico de compras
     public List<Cliente> buscarClientesComFiltroDinamicoCriteria(
             String nomeParcial,
             String cidadeParcial,

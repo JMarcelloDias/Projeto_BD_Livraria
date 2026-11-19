@@ -97,7 +97,8 @@ public class LivroDAO extends GenericDAO<Livro, Long> {
         }
     }
 
-    //Criteria API 1 - Filtro dinâmico de livros por título, categoria, faixa de preço, tipo de capa e estoque
+    //Criteria API 1 
+    // essa criteria permite buscar livros com base em múltiplos critérios opcionais, incluindo título parcial, nome da categoria, faixa de preço, tipo de capa e se o livro está disponível em estoque
     public List<Livro> buscarComFiltroDinamicoCriteria(
             String tituloParcial,
             String nomeCategoria,
