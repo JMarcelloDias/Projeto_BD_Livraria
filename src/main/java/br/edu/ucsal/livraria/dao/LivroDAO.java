@@ -24,7 +24,7 @@ public class LivroDAO extends GenericDAO<Livro, Long> {
         super(Livro.class);
     }
 
-    // faz um ranking dos livros mais vendidos em quantidade e receita 
+    // JPQL - faz um ranking dos livros mais vendidos em quantidade e receita 
     public List<Object[]> buscarRankingLivrosMaisVendidos(int limite) {
         EntityManager em = JPAUtil.getEntityManager();
         try {
@@ -43,7 +43,7 @@ public class LivroDAO extends GenericDAO<Livro, Long> {
         }
     }
 
-    // retorna um faturamento por Categoria e por Departamento
+    // JPQL - retorna um faturamento por Categoria e por Departamento
     public List<Object[]> buscarFaturamentoPorCategoriaEDepartamento() {
         EntityManager em = JPAUtil.getEntityManager();
         try {
@@ -60,7 +60,7 @@ public class LivroDAO extends GenericDAO<Livro, Long> {
         }
     }
 
-    // busca de livros por título, editora ou nome de autor
+    // JPQL - busca de livros por título, editora ou nome de autor
     public List<Object[]> buscarPorTermoTituloEditoraOuAutor(String termo) {
         EntityManager em = JPAUtil.getEntityManager();
         try {
@@ -82,7 +82,7 @@ public class LivroDAO extends GenericDAO<Livro, Long> {
         }
     }
 
-    // retorna o livro que o preço de capa está acima da média de todos os livros
+    // JPQL - retorna o livro que o preço de capa está acima da média de todos os livros
     public List<Livro> buscarLivrosComPrecoAcimaDaMedia() {
         EntityManager em = JPAUtil.getEntityManager();
         try {
