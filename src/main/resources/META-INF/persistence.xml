@@ -13,12 +13,12 @@
         <class>br.edu.ucsal.livraria.model.Cliente</class>
         <class>br.edu.ucsal.livraria.model.Funcionario</class>
         <class>br.edu.ucsal.livraria.model.Livro</class>
-        <!-- <class>br.edu.ucsal.livraria.model.DetalheLivro</class> -->
-        <!-- <class>br.edu.ucsal.livraria.model.Autor</class> -->
-        <!-- <class>br.edu.ucsal.livraria.model.Categoria</class> -->
-        <!-- <class>br.edu.ucsal.livraria.model.Loja</class> -->
-        <!-- <class>br.edu.ucsal.livraria.model.Venda</class> -->
-        <!-- <class>br.edu.ucsal.livraria.model.ItemVenda</class> -->
+        <class>br.edu.ucsal.livraria.model.DetalheLivro</class> 
+        <class>br.edu.ucsal.livraria.model.Autor</class>
+        <class>br.edu.ucsal.livraria.model.Categoria</class> 
+        <class>br.edu.ucsal.livraria.model.Loja</class>
+        <class>br.edu.ucsal.livraria.model.Venda</class>
+        <class>br.edu.ucsal.livraria.model.ItemVenda</class>
 
         <properties>
             <!-- Configurações do Mysql -->
