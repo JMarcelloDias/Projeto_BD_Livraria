@@ -8,7 +8,8 @@ import br.edu.ucsal.livraria.util.JPAUtil;
 
 public class GenericDAO <T, ID extends Serializable> {
 
-    private final Class<T> classeEntidade;
+    // protected para que seja herdada por LivroDAO e VendaDAO
+    protected final Class<T> classeEntidade;
 
     public GenericDAO(Class<T> classeEntidade) {
         this.classeEntidade = classeEntidade;
@@ -27,6 +28,28 @@ public class GenericDAO <T, ID extends Serializable> {
             throw new RuntimeException("Erro ao salvar: " + e.getMessage(), e);
         } finally {
             em.close(); // Entidade passa para o estado DETACHED
+        }
+    }
+
+    // CREATE EM LOTE: Útil para carga massiva com flush/clear periódico
+    public void salvarEmLote(List<T> entidades, int tamanhoBatch) {
+        EntityManager em = JPAUtil.getEntityManager();
+        EntityTransaction tx = em.getTransaction();
+        try {
+            tx.begin();
+            for (int i = 0; i < entidades.size(); i++) {
+                em.persist(entidades.get(i));
+                if (tamanhoBatch > 0 && (i + 1) % tamanhoBatch == 0) {
+                    em.flush();
+                    em.clear();
+                }
+            }
+            tx.commit();
+        } catch (Exception e) {
+            if (tx.isActive()) tx.rollback();
+            throw new RuntimeException("Erro ao salvar em lote: " + e.getMessage(), e);
+        } finally {
+            em.close();
         }
     }
 
@@ -82,6 +105,17 @@ public class GenericDAO <T, ID extends Serializable> {
         try {
             String jpql = "SELECT e FROM " + classeEntidade.getSimpleName() + " e";
             return em.createQuery(jpql, classeEntidade).getResultList();
+        } finally {
+            em.close();
+        }
+    }
+
+    // COUNT (via JPQL) para contar todas as entidades da classe
+    public long contarTodos() {
+        EntityManager em = JPAUtil.getEntityManager();
+        try {
+            String jpql = "SELECT COUNT(e) FROM " + classeEntidade.getSimpleName() + " e";
+            return em.createQuery(jpql, Long.class).getSingleResult();
         } finally {
             em.close();
         }
