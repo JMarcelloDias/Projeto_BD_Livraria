@@ -22,6 +22,8 @@ import br.edu.ucsal.livraria.model.Venda;
 import br.edu.ucsal.livraria.model.enums.FormaPagamento;
 import br.edu.ucsal.livraria.model.enums.TipoCanal;
 import br.edu.ucsal.livraria.model.enums.TipoCapa;
+import br.edu.ucsal.livraria.service.CargaDadosService;
+import br.edu.ucsal.livraria.service.ExecutorETL;
 import br.edu.ucsal.livraria.util.JPAUtil;
 
 public class MenuConsole {
@@ -321,7 +323,7 @@ public class MenuConsole {
     private static void executarCargaInicialOLTP() {
         System.out.println("\n--- [CARGA MASSIVA DE DADOS OLTP] ---");
         System.out.println("Gerando no mínimo 200 clientes, 100 livros, 5 lojas (físicas e online) e 2.000 vendas...");
-        System.out.println("[INTEGRAÇÃO]: Ponto de chamada pronto para CargaDadosService (Branch: feat/carga-oltp-e-etl).");
+        new CargaDadosService().executarCargaInicial();
     }
 
     private static void menuConsultasJpqlCriteria() {
@@ -456,7 +458,7 @@ public class MenuConsole {
 
     private static void executarProcessoETL() {
         System.out.println("\n--- [EXECUÇÃO DO ETL INCREMENTAL: OLTP -> DATA WAREHOUSE] ---");
-        System.out.println("[INTEGRAÇÃO]: Ponto de chamada pronto para ExecutorETL (Branch: feat/carga-oltp-e-etl).");
+        new ExecutorETL().executarETLIncremental();
     }
 
     private static int lerInteiro(String mensagem) {
