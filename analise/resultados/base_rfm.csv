@@ -1,0 +1,221 @@
+id_cliente,nome,cidade,estado,recencia_dias,frequencia,valor_total,ticket_medio,pct_pedidos_online
+1,Cliente 1 Rodrigues,São Paulo,SP,69,7,2093.02,299.0,42.9
+2,Cliente 2 Gomes,Rio De Janeiro,RJ,63,14,4405.05,314.65,28.6
+3,Cliente 3 Martins,Belo Horizonte,MG,4,8,3104.01,388.0,0.0
+4,Cliente 4 Rocha,Recife,PE,20,10,3742.28,374.23,50.0
+5,Cliente 5 Ribeiro,Curitiba,PR,98,6,2274.57,379.1,16.7
+6,Cliente 6 Ferreira,Porto Alegre,RS,13,11,4058.44,368.95,27.3
+7,Cliente 7 Rodrigues,Fortaleza,CE,0,16,5352.9,334.56,12.5
+8,Cliente 8 Gomes,Brasília,DF,47,12,5813.12,484.43,0.0
+9,Cliente 9 Martins,Manaus,AM,94,12,4888.95,407.41,0.0
+10,Cliente 10 Rocha,Salvador,BA,191,12,5578.8,464.9,0.0
+11,Cliente 11 Ribeiro,São Paulo,SP,36,8,2399.72,299.97,12.5
+12,Cliente 12 Ferreira,Rio De Janeiro,RJ,26,15,5154.11,343.61,13.3
+13,Cliente 13 Rodrigues,Belo Horizonte,MG,21,12,5349.91,445.83,16.7
+14,Cliente 14 Gomes,Recife,PE,265,4,1895.9,473.98,0.0
+15,Cliente 15 Martins,Curitiba,PR,141,9,3715.08,412.79,11.1
+16,Cliente 16 Rocha,Porto Alegre,RS,108,9,3922.67,435.85,22.2
+17,Cliente 17 Ribeiro,Fortaleza,CE,153,12,4376.23,364.69,16.7
+18,Cliente 18 Ferreira,Brasília,DF,135,10,3835.12,383.51,20.0
+19,Cliente 19 Rodrigues,Manaus,AM,27,7,2197.92,313.99,0.0
+20,Cliente 20 Gomes,Salvador,BA,60,9,3044.13,338.24,22.2
+21,Cliente 21 Martins,São Paulo,SP,7,6,2526.83,421.14,16.7
+22,Cliente 22 Rocha,Rio De Janeiro,RJ,59,9,3653.14,405.9,22.2
+23,Cliente 23 Ribeiro,Belo Horizonte,MG,136,11,5131.45,466.5,9.1
+24,Cliente 24 Ferreira,Recife,PE,22,15,7001.98,466.8,13.3
+25,Cliente 25 Rodrigues,Curitiba,PR,0,12,4759.27,396.61,0.0
+26,Cliente 26 Gomes,Porto Alegre,RS,68,10,4626.27,462.63,10.0
+27,Cliente 27 Martins,Fortaleza,CE,100,8,3852.43,481.55,0.0
+28,Cliente 28 Rocha,Brasília,DF,134,10,3807.04,380.7,20.0
+29,Cliente 29 Ribeiro,Manaus,AM,80,10,5308.13,530.81,20.0
+30,Cliente 30 Ferreira,Salvador,BA,16,8,2508.73,313.59,0.0
+31,Cliente 31 Rodrigues,São Paulo,SP,19,11,4128.85,375.35,9.1
+32,Cliente 32 Gomes,Rio De Janeiro,RJ,7,7,3339.84,477.12,0.0
+33,Cliente 33 Martins,Belo Horizonte,MG,158,4,1837.03,459.26,50.0
+34,Cliente 34 Rocha,Recife,PE,202,7,2764.16,394.88,0.0
+35,Cliente 35 Ribeiro,Curitiba,PR,4,11,3864.63,351.33,9.1
+36,Cliente 36 Ferreira,Porto Alegre,RS,53,12,5565.03,463.75,8.3
+37,Cliente 37 Rodrigues,Fortaleza,CE,18,10,3872.64,387.26,10.0
+38,Cliente 38 Gomes,Brasília,DF,236,13,6128.91,471.45,23.1
+39,Cliente 39 Martins,Manaus,AM,85,13,5293.42,407.19,38.5
+40,Cliente 40 Rocha,Salvador,BA,129,7,2096.47,299.5,14.3
+41,Cliente 41 Ribeiro,São Paulo,SP,62,11,5120.94,465.54,9.1
+42,Cliente 42 Ferreira,Rio De Janeiro,RJ,9,12,3491.0,290.92,16.7
+43,Cliente 43 Rodrigues,Belo Horizonte,MG,2,9,3267.34,363.04,11.1
+44,Cliente 44 Gomes,Recife,PE,31,7,1507.68,215.38,14.3
+45,Cliente 45 Martins,Curitiba,PR,128,12,4336.26,361.36,16.7
+46,Cliente 46 Rocha,Porto Alegre,RS,45,8,3118.12,389.77,12.5
+47,Cliente 47 Ribeiro,Fortaleza,CE,8,13,5910.3,454.64,0.0
+48,Cliente 48 Ferreira,Brasília,DF,18,10,4014.51,401.45,10.0
+49,Cliente 49 Rodrigues,Manaus,AM,213,10,4677.08,467.71,0.0
+50,Cliente 50 Gomes,Salvador,BA,8,14,5764.19,411.73,14.3
+51,Cliente 51 Martins,São Paulo,SP,42,13,4900.98,377.0,23.1
+52,Cliente 52 Rocha,Rio De Janeiro,RJ,71,7,3282.26,468.89,14.3
+53,Cliente 53 Ribeiro,Belo Horizonte,MG,25,5,2129.72,425.94,0.0
+54,Cliente 54 Ferreira,Recife,PE,104,9,1985.49,220.61,33.3
+55,Cliente 55 Rodrigues,Curitiba,PR,35,14,4978.54,355.61,14.3
+56,Cliente 56 Gomes,Porto Alegre,RS,11,13,5669.84,436.14,0.0
+57,Cliente 57 Martins,Fortaleza,CE,355,5,2426.6,485.32,0.0
+58,Cliente 58 Rocha,Brasília,DF,23,6,2653.56,442.26,16.7
+59,Cliente 59 Ribeiro,Manaus,AM,25,9,3539.0,393.22,11.1
+60,Cliente 60 Ferreira,Salvador,BA,50,8,2747.8,343.48,0.0
+61,Cliente 61 Rodrigues,São Paulo,SP,19,12,3293.53,274.46,25.0
+62,Cliente 62 Gomes,Rio De Janeiro,RJ,166,11,3776.97,343.36,18.2
+63,Cliente 63 Martins,Belo Horizonte,MG,13,14,6657.31,475.52,21.4
+64,Cliente 64 Rocha,Recife,PE,63,8,4484.85,560.61,37.5
+65,Cliente 65 Ribeiro,Curitiba,PR,96,9,3437.15,381.91,22.2
+66,Cliente 66 Ferreira,Porto Alegre,RS,41,10,2073.85,207.39,20.0
+67,Cliente 67 Rodrigues,Fortaleza,CE,141,14,4025.07,287.51,14.3
+68,Cliente 68 Gomes,Brasília,DF,126,13,6434.74,494.98,30.8
+69,Cliente 69 Martins,Manaus,AM,80,12,6085.71,507.14,16.7
+70,Cliente 70 Rocha,Salvador,BA,32,8,3289.05,411.13,0.0
+71,Cliente 71 Ribeiro,São Paulo,SP,60,10,6504.81,650.48,0.0
+72,Cliente 72 Ferreira,Rio De Janeiro,RJ,98,6,1251.26,208.54,0.0
+73,Cliente 73 Rodrigues,Belo Horizonte,MG,72,11,3927.66,357.06,0.0
+74,Cliente 74 Gomes,Recife,PE,256,8,4791.96,599.0,12.5
+75,Cliente 75 Martins,Curitiba,PR,67,9,3156.08,350.68,33.3
+76,Cliente 76 Rocha,Porto Alegre,RS,33,8,3899.07,487.38,25.0
+77,Cliente 77 Ribeiro,Fortaleza,CE,92,8,4541.23,567.65,0.0
+78,Cliente 78 Ferreira,Brasília,DF,67,13,5868.02,451.39,15.4
+79,Cliente 79 Rodrigues,Manaus,AM,0,4,957.91,239.48,0.0
+80,Cliente 80 Gomes,Salvador,BA,64,11,4153.73,377.61,9.1
+81,Cliente 81 Martins,São Paulo,SP,13,14,7116.43,508.32,0.0
+82,Cliente 82 Rocha,Rio De Janeiro,RJ,61,11,4449.79,404.53,18.2
+83,Cliente 83 Ribeiro,Belo Horizonte,MG,2,8,3126.79,390.85,25.0
+84,Cliente 84 Ferreira,Recife,PE,109,11,5867.02,533.37,9.1
+85,Cliente 85 Rodrigues,Curitiba,PR,97,5,2506.41,501.28,0.0
+86,Cliente 86 Gomes,Porto Alegre,RS,54,8,2248.01,281.0,37.5
+87,Cliente 87 Martins,Fortaleza,CE,5,8,2775.87,346.98,12.5
+88,Cliente 88 Rocha,Brasília,DF,77,13,5836.01,448.92,7.7
+89,Cliente 89 Ribeiro,Manaus,AM,27,12,5289.58,440.8,25.0
+90,Cliente 90 Ferreira,Salvador,BA,17,17,7624.63,448.51,35.3
+91,Cliente 91 Rodrigues,São Paulo,SP,83,8,4110.86,513.86,25.0
+92,Cliente 92 Gomes,Rio De Janeiro,RJ,9,14,7938.66,567.05,0.0
+93,Cliente 93 Martins,Belo Horizonte,MG,33,10,3808.47,380.85,30.0
+94,Cliente 94 Rocha,Recife,PE,40,9,2836.73,315.19,0.0
+95,Cliente 95 Ribeiro,Curitiba,PR,17,11,3353.76,304.89,9.1
+96,Cliente 96 Ferreira,Porto Alegre,RS,51,8,2864.16,358.02,25.0
+97,Cliente 97 Rodrigues,Fortaleza,CE,184,9,3659.36,406.6,66.7
+98,Cliente 98 Gomes,Brasília,DF,130,5,1415.47,283.09,20.0
+99,Cliente 99 Martins,Manaus,AM,6,14,4483.1,320.22,21.4
+100,Cliente 100 Rocha,Salvador,BA,34,15,6212.08,414.14,13.3
+101,Cliente 101 Ribeiro,São Paulo,SP,8,14,7571.8,540.84,0.0
+102,Cliente 102 Ferreira,Rio De Janeiro,RJ,56,9,3315.44,368.38,22.2
+103,Cliente 103 Rodrigues,Belo Horizonte,MG,105,11,3596.82,326.98,18.2
+104,Cliente 104 Gomes,Recife,PE,31,4,1295.72,323.93,50.0
+105,Cliente 105 Martins,Curitiba,PR,26,14,5921.7,422.98,28.6
+106,Cliente 106 Rocha,Porto Alegre,RS,239,8,3643.45,455.43,25.0
+107,Cliente 107 Ribeiro,Fortaleza,CE,1,8,5069.82,633.73,12.5
+108,Cliente 108 Ferreira,Brasília,DF,101,10,4240.1,424.01,20.0
+109,Cliente 109 Rodrigues,Manaus,AM,42,15,5787.9,385.86,13.3
+110,Cliente 110 Gomes,Salvador,BA,115,4,2873.46,718.37,0.0
+111,Cliente 111 Martins,São Paulo,SP,2,5,2908.06,581.61,0.0
+112,Cliente 112 Rocha,Rio De Janeiro,RJ,53,10,3780.91,378.09,0.0
+113,Cliente 113 Ribeiro,Belo Horizonte,MG,47,11,4970.96,451.91,27.3
+114,Cliente 114 Ferreira,Recife,PE,16,14,7895.31,563.95,28.6
+115,Cliente 115 Rodrigues,Curitiba,PR,46,7,3718.0,531.14,0.0
+116,Cliente 116 Gomes,Porto Alegre,RS,44,8,2373.32,296.67,37.5
+117,Cliente 117 Martins,Fortaleza,CE,30,10,4676.62,467.66,20.0
+118,Cliente 118 Rocha,Brasília,DF,127,10,3233.8,323.38,0.0
+119,Cliente 119 Ribeiro,Manaus,AM,70,10,5109.05,510.91,10.0
+120,Cliente 120 Ferreira,Salvador,BA,0,3,1511.76,503.92,33.3
+121,Cliente 121 Rodrigues,São Paulo,SP,40,11,6859.84,623.62,18.2
+122,Cliente 122 Gomes,Rio De Janeiro,RJ,241,7,2099.16,299.88,0.0
+123,Cliente 123 Martins,Belo Horizonte,MG,53,5,2974.43,594.89,20.0
+124,Cliente 124 Rocha,Recife,PE,21,13,4928.35,379.1,7.7
+125,Cliente 125 Ribeiro,Curitiba,PR,95,14,6879.85,491.42,35.7
+126,Cliente 126 Ferreira,Porto Alegre,RS,92,6,1653.55,275.59,0.0
+127,Cliente 127 Rodrigues,Fortaleza,CE,6,12,4358.86,363.24,25.0
+128,Cliente 128 Gomes,Brasília,DF,113,10,2982.33,298.23,10.0
+129,Cliente 129 Martins,Manaus,AM,83,17,7528.55,442.86,17.6
+130,Cliente 130 Rocha,Salvador,BA,94,13,4556.64,350.51,15.4
+131,Cliente 131 Ribeiro,São Paulo,SP,10,11,4052.66,368.42,9.1
+132,Cliente 132 Ferreira,Rio De Janeiro,RJ,40,10,3625.33,362.53,30.0
+133,Cliente 133 Rodrigues,Belo Horizonte,MG,3,13,6655.04,511.93,23.1
+134,Cliente 134 Gomes,Recife,PE,250,6,1805.66,300.94,0.0
+135,Cliente 135 Martins,Curitiba,PR,5,9,3262.25,362.47,0.0
+136,Cliente 136 Rocha,Porto Alegre,RS,10,9,3634.82,403.87,11.1
+137,Cliente 137 Ribeiro,Fortaleza,CE,61,11,3250.25,295.48,27.3
+138,Cliente 138 Ferreira,Brasília,DF,89,5,1961.38,392.28,20.0
+139,Cliente 139 Rodrigues,Manaus,AM,35,14,5932.47,423.75,7.1
+140,Cliente 140 Gomes,Salvador,BA,33,10,2822.87,282.29,10.0
+141,Cliente 141 Martins,São Paulo,SP,11,12,3968.59,330.72,16.7
+142,Cliente 142 Rocha,Rio De Janeiro,RJ,79,12,4341.35,361.78,0.0
+143,Cliente 143 Ribeiro,Belo Horizonte,MG,108,12,5290.07,440.84,33.3
+144,Cliente 144 Ferreira,Recife,PE,14,10,3887.73,388.77,30.0
+145,Cliente 145 Rodrigues,Curitiba,PR,213,7,2486.06,355.15,14.3
+146,Cliente 146 Gomes,Porto Alegre,RS,12,16,7088.32,443.02,37.5
+147,Cliente 147 Martins,Fortaleza,CE,50,8,2465.03,308.13,50.0
+148,Cliente 148 Rocha,Brasília,DF,132,5,2923.63,584.73,40.0
+149,Cliente 149 Ribeiro,Manaus,AM,57,10,3738.29,373.83,20.0
+150,Cliente 150 Ferreira,Salvador,BA,66,8,3513.69,439.21,0.0
+151,Cliente 151 Rodrigues,São Paulo,SP,68,9,3507.57,389.73,33.3
+152,Cliente 152 Gomes,Rio De Janeiro,RJ,45,9,4106.89,456.32,22.2
+153,Cliente 153 Martins,Belo Horizonte,MG,36,15,6520.11,434.67,0.0
+154,Cliente 154 Rocha,Recife,PE,25,12,5112.98,426.08,8.3
+155,Cliente 155 Ribeiro,Curitiba,PR,23,9,3235.51,359.5,22.2
+156,Cliente 156 Ferreira,Porto Alegre,RS,16,12,6117.48,509.79,33.3
+157,Cliente 157 Rodrigues,Fortaleza,CE,107,7,2234.88,319.27,14.3
+158,Cliente 158 Gomes,Brasília,DF,101,9,4941.87,549.1,11.1
+159,Cliente 159 Martins,Manaus,AM,23,6,3148.18,524.7,16.7
+160,Cliente 160 Rocha,Salvador,BA,3,14,5792.73,413.77,7.1
+161,Cliente 161 Ribeiro,São Paulo,SP,24,13,4739.35,364.57,7.7
+162,Cliente 162 Ferreira,Rio De Janeiro,RJ,12,8,4186.06,523.26,12.5
+163,Cliente 163 Rodrigues,Belo Horizonte,MG,9,12,3818.14,318.18,8.3
+164,Cliente 164 Gomes,Recife,PE,165,10,3716.08,371.61,0.0
+165,Cliente 165 Martins,Curitiba,PR,111,4,1678.48,419.62,25.0
+166,Cliente 166 Rocha,Porto Alegre,RS,30,7,3460.32,494.33,0.0
+167,Cliente 167 Ribeiro,Fortaleza,CE,58,8,4877.81,609.73,25.0
+168,Cliente 168 Ferreira,Brasília,DF,31,11,3849.43,349.95,0.0
+169,Cliente 169 Rodrigues,Manaus,AM,32,11,4258.99,387.18,36.4
+170,Cliente 170 Gomes,Salvador,BA,157,8,2948.0,368.5,0.0
+171,Cliente 171 Martins,São Paulo,SP,51,13,5182.46,398.65,7.7
+172,Cliente 172 Rocha,Rio De Janeiro,RJ,413,7,3628.92,518.42,14.3
+173,Cliente 173 Ribeiro,Belo Horizonte,MG,34,10,4370.59,437.06,10.0
+174,Cliente 174 Ferreira,Recife,PE,64,6,2594.69,432.45,0.0
+175,Cliente 175 Rodrigues,Curitiba,PR,7,13,5969.23,459.17,23.1
+176,Cliente 176 Gomes,Porto Alegre,RS,203,8,2574.77,321.85,37.5
+177,Cliente 177 Martins,Fortaleza,CE,155,13,6354.51,488.81,0.0
+178,Cliente 178 Rocha,Brasília,DF,87,7,3509.89,501.41,14.3
+179,Cliente 179 Ribeiro,Manaus,AM,59,9,4030.07,447.79,22.2
+180,Cliente 180 Ferreira,Salvador,BA,76,14,5941.93,424.42,14.3
+181,Cliente 181 Rodrigues,São Paulo,SP,1,14,5793.65,413.83,21.4
+182,Cliente 182 Gomes,Rio De Janeiro,RJ,76,12,4216.89,351.41,25.0
+183,Cliente 183 Martins,Belo Horizonte,MG,69,12,5211.42,434.29,8.3
+184,Cliente 184 Rocha,Recife,PE,5,12,4382.25,365.19,25.0
+185,Cliente 185 Ribeiro,Curitiba,PR,74,10,6020.94,602.09,10.0
+186,Cliente 186 Ferreira,Porto Alegre,RS,233,9,4680.91,520.1,11.1
+187,Cliente 187 Rodrigues,Fortaleza,CE,102,11,5175.73,470.52,9.1
+188,Cliente 188 Gomes,Brasília,DF,65,8,4559.89,569.99,12.5
+189,Cliente 189 Martins,Manaus,AM,137,5,1562.77,312.55,60.0
+190,Cliente 190 Rocha,Salvador,BA,15,13,5800.91,446.22,15.4
+191,Cliente 191 Ribeiro,São Paulo,SP,4,15,4908.94,327.26,6.7
+192,Cliente 192 Ferreira,Rio De Janeiro,RJ,6,7,5046.75,720.96,0.0
+193,Cliente 193 Rodrigues,Belo Horizonte,MG,39,15,7204.73,480.32,20.0
+194,Cliente 194 Gomes,Recife,PE,159,12,4399.47,366.62,8.3
+195,Cliente 195 Martins,Curitiba,PR,14,8,4109.76,513.72,0.0
+196,Cliente 196 Rocha,Porto Alegre,RS,1,11,4365.86,396.9,18.2
+197,Cliente 197 Ribeiro,Fortaleza,CE,124,7,2675.61,382.23,0.0
+198,Cliente 198 Ferreira,Brasília,DF,14,8,4642.83,580.35,0.0
+199,Cliente 199 Rodrigues,Manaus,AM,86,9,3201.47,355.72,11.1
+200,Cliente 200 Gomes,Salvador,BA,209,11,5523.16,502.11,27.3
+201,Cliente 201 Martins,São Paulo,SP,90,16,7273.48,454.59,6.3
+202,Cliente 202 Rocha,Rio De Janeiro,RJ,93,13,3880.53,298.5,23.1
+203,Cliente 203 Ribeiro,Belo Horizonte,MG,57,9,4843.41,538.16,11.1
+204,Cliente 204 Ferreira,Recife,PE,10,13,5918.86,455.3,30.8
+205,Cliente 205 Rodrigues,Curitiba,PR,15,17,8796.56,517.44,17.6
+206,Cliente 206 Gomes,Porto Alegre,RS,82,11,4680.71,425.52,18.2
+207,Cliente 207 Martins,Fortaleza,CE,32,4,1954.8,488.7,0.0
+208,Cliente 208 Rocha,Brasília,DF,110,9,4567.62,507.51,22.2
+209,Cliente 209 Ribeiro,Manaus,AM,74,12,4646.94,387.25,8.3
+210,Cliente 210 Ferreira,Salvador,BA,3,6,2491.02,415.17,16.7
+211,Cliente 211 Rodrigues,São Paulo,SP,110,8,2743.98,343.0,25.0
+212,Cliente 212 Gomes,Rio De Janeiro,RJ,88,11,4816.04,437.82,18.2
+213,Cliente 213 Martins,Belo Horizonte,MG,11,9,2030.5,225.61,22.2
+214,Cliente 214 Rocha,Recife,PE,29,6,1902.26,317.04,0.0
+215,Cliente 215 Ribeiro,Curitiba,PR,28,8,4694.21,586.78,0.0
+216,Cliente 216 Ferreira,Porto Alegre,RS,73,11,4662.49,423.86,9.1
+217,Cliente 217 Rodrigues,Fortaleza,CE,17,9,4430.94,492.33,11.1
+218,Cliente 218 Gomes,Brasília,DF,86,13,6364.55,489.58,7.7
+219,Cliente 219 Martins,Manaus,AM,18,9,3932.94,436.99,11.1
+220,Cliente 220 Rocha,Salvador,BA,56,11,3447.47,313.41,9.1

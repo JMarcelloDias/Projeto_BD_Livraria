@@ -1,0 +1,4 @@
+cluster,clientes,recencia_media,frequencia_media,valor_medio,ticket_medio,pct_online_medio,receita_total,pct_clientes,pct_receita,segmento
+1,89,47.2,12.79,5504.03,431.81,15.25,489858.94,40.45,53.37,Melhores clientes (frequentes e de alto valor)
+2,25,210.84,8.68,3631.04,419.55,15.04,90775.88,11.36,9.89,Em risco (sem comprar há mais tempo)
+0,106,52.33,7.97,3181.89,406.03,15.21,337279.94,48.18,36.74,Regulares (frequência e valor medianos)

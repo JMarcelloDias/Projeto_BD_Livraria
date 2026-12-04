@@ -1,0 +1,7 @@
+consulta,modelo,juncoes,linhas_resultado,repeticoes,tempo_servidor_mediana_ms,tempo_servidor_media_ms,tempo_cliente_mediana_ms
+T1,OLTP,4,60,30,8.74,8.811,8.41
+T1,ESTRELA,3,60,30,5.646,5.843,4.912
+T1,FLOCO,7,60,30,7.063,7.137,7.431
+T2,OLTP,2,31,30,5.606,5.781,5.377
+T2,ESTRELA,2,31,30,3.634,3.802,3.74
+T2,FLOCO,2,31,30,3.534,3.541,3.367

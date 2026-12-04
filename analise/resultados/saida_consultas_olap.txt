@@ -1,0 +1,700 @@
+SELECT t.ano,
+       t.trimestre,
+       t.mes,
+       COUNT(DISTINCT f.num_venda)  AS vendas,
+       SUM(f.quantidade)            AS livros_vendidos,
+       SUM(f.valor_liquido)         AS receita_liquida
+FROM dw.fato_venda f
+JOIN dw.dim_tempo t ON t.sk_tempo = f.sk_tempo
+GROUP BY ROLLUP (t.ano, t.trimestre, t.mes)
+ORDER BY t.ano, t.trimestre, t.mes;
+ ano  | trimestre | mes | vendas | livros_vendidos | receita_liquida 
+------+-----------+-----+--------+-----------------+-----------------
+ 2024 |         4 |  12 |     81 |             341 |        34572.71
+ 2024 |         4 |     |     81 |             341 |        34572.71
+ 2024 |           |     |     81 |             341 |        34572.71
+ 2025 |         1 |   1 |     93 |             372 |        38753.81
+ 2025 |         1 |   2 |     85 |             345 |        36881.88
+ 2025 |         1 |   3 |     93 |             365 |        37154.08
+ 2025 |         1 |     |    271 |            1082 |       112789.77
+ 2025 |         2 |   4 |     91 |             387 |        40438.80
+ 2025 |         2 |   5 |     93 |             386 |        41328.06
+ 2025 |         2 |   6 |     90 |             355 |        37918.87
+ 2025 |         2 |     |    274 |            1128 |       119685.73
+ 2025 |         3 |   7 |     94 |             383 |        36063.55
+ 2025 |         3 |   8 |     93 |             372 |        37567.47
+ 2025 |         3 |   9 |     91 |             368 |        37318.56
+ 2025 |         3 |     |    278 |            1123 |       110949.58
+ 2025 |         4 |  10 |     93 |             377 |        41447.12
+ 2025 |         4 |  11 |     90 |             376 |        41122.92
+ 2025 |         4 |  12 |     94 |             384 |        37949.51
+ 2025 |         4 |     |    277 |            1137 |       120519.55
+ 2025 |           |     |   1100 |            4470 |       463944.63
+ 2026 |         1 |   1 |     93 |             376 |        39894.01
+ 2026 |         1 |   2 |     85 |             353 |        37449.66
+ 2026 |         1 |   3 |     93 |             360 |        36876.78
+ 2026 |         1 |     |    271 |            1089 |       114220.45
+ 2026 |         2 |   4 |     91 |             377 |        38911.16
+ 2026 |         2 |   5 |     93 |             367 |        36342.93
+ 2026 |         2 |   6 |     90 |             356 |        35502.84
+ 2026 |         2 |     |    274 |            1100 |       110756.93
+ 2026 |         3 |   7 |     94 |             394 |        41281.50
+ 2026 |         3 |   8 |     93 |             361 |        37581.35
+ 2026 |         3 |   9 |     91 |             372 |        38157.16
+ 2026 |         3 |     |    278 |            1127 |       117020.01
+ 2026 |         4 |  10 |     93 |             371 |        37961.02
+ 2026 |         4 |  11 |     90 |             363 |        34748.40
+ 2026 |         4 |  12 |     13 |              49 |         4690.61
+ 2026 |         4 |     |    196 |             783 |        77400.03
+ 2026 |           |     |   1019 |            4099 |       419397.42
+      |           |     |   2200 |            8910 |       917914.76
+(38 linhas)
+
+SELECT CASE WHEN GROUPING(lj.regiao) = 1 THEN 'TOTAL GERAL' ELSE lj.regiao END AS regiao,
+       CASE WHEN GROUPING(lj.estado) = 1 AND GROUPING(lj.regiao) = 0
+            THEN 'Subtotal região' ELSE lj.estado END                           AS estado,
+       CASE WHEN GROUPING(lj.nome) = 1 AND GROUPING(lj.estado) = 0
+            THEN 'Subtotal estado' ELSE lj.nome END                             AS loja,
+       SUM(f.valor_bruto)    AS receita_bruta,
+       SUM(f.desconto)       AS desconto,
+       SUM(f.valor_liquido)  AS receita_liquida
+FROM dw.fato_venda f
+JOIN dw.dim_loja lj ON lj.sk_loja = f.sk_loja
+GROUP BY ROLLUP (lj.regiao, lj.estado, lj.nome)
+ORDER BY GROUPING(lj.regiao), lj.regiao, GROUPING(lj.estado), lj.estado,
+         GROUPING(lj.nome), lj.nome;
+   regiao    |     estado      |            loja             | receita_bruta | desconto | receita_liquida 
+-------------+-----------------+-----------------------------+---------------+----------+-----------------
+ Nordeste    | BA              | Livraria Barra Shopping     |     162421.80 |  2063.07 |       160358.73
+ Nordeste    | BA              | Livraria Central Salvador   |     155520.90 |  1837.28 |       153683.62
+ Nordeste    | BA              | Subtotal estado             |     317942.70 |  3900.35 |       314042.35
+ Nordeste    | Subtotal região |                             |     317942.70 |  3900.35 |       314042.35
+ Sudeste     | MG              | Livraria Savassi            |     147450.90 |  1631.78 |       145819.12
+ Sudeste     | MG              | Subtotal estado             |     147450.90 |  1631.78 |       145819.12
+ Sudeste     | RJ              | Livraria Copacabana         |     163579.10 |  1991.49 |       161587.61
+ Sudeste     | RJ              | Subtotal estado             |     163579.10 |  1991.49 |       161587.61
+ Sudeste     | SP              | Livraria Digital E-Commerce |     145144.00 |  1718.54 |       143425.46
+ Sudeste     | SP              | Livraria Paulista           |     154978.80 |  1938.58 |       153040.22
+ Sudeste     | SP              | Subtotal estado             |     300122.80 |  3657.12 |       296465.68
+ Sudeste     | Subtotal região |                             |     611152.80 |  7280.39 |       603872.41
+ TOTAL GERAL |                 |                             |     929095.50 | 11180.74 |       917914.76
+(13 linhas)
+
+SELECT l.departamento,
+       l.categoria,
+       SUM(f.quantidade)     AS livros_vendidos,
+       SUM(f.valor_liquido)  AS receita_liquida,
+       ROUND(100.0 * SUM(f.valor_liquido)
+             / SUM(SUM(f.valor_liquido)) OVER (PARTITION BY l.departamento), 1) AS pct_no_departamento
+FROM dw.fato_venda f
+JOIN dw.dim_livro l ON l.sk_livro = f.sk_livro
+GROUP BY l.departamento, l.categoria
+ORDER BY l.departamento, receita_liquida DESC;
+ departamento |        categoria        | livros_vendidos | receita_liquida | pct_no_departamento 
+--------------+-------------------------+-----------------+-----------------+---------------------
+ Acadêmico    | Direito Civil           |             867 |        98105.09 |               100.0
+ Infantil     | Literatura Infantil     |             899 |       112807.79 |               100.0
+ Literatura   | Romance Brasileiro      |             910 |       104562.75 |                37.6
+ Literatura   | Ficção Científica       |             858 |       103677.78 |                37.2
+ Literatura   | Fantasia                |             869 |        70096.77 |                25.2
+ Negócios     | Finanças Pessoais       |             880 |        93412.98 |                55.1
+ Negócios     | Administração           |             836 |        76200.70 |                44.9
+ Tecnologia   | Inteligência Artificial |             906 |        94332.93 |                36.4
+ Tecnologia   | Banco de Dados          |             931 |        88267.85 |                34.1
+ Tecnologia   | Engenharia de Software  |             954 |        76450.12 |                29.5
+(10 linhas)
+
+SELECT lj.nome                       AS loja,
+       v.nome                        AS vendedor,
+       v.cargo,
+       COUNT(DISTINCT f.num_venda)   AS vendas,
+       SUM(f.valor_liquido)          AS receita_liquida,
+       ROUND(SUM(f.valor_liquido) / COUNT(DISTINCT f.num_venda), 2) AS ticket_medio
+FROM dw.fato_venda f
+JOIN dw.dim_loja     lj ON lj.sk_loja    = f.sk_loja
+JOIN dw.dim_vendedor v  ON v.sk_vendedor = f.sk_vendedor
+JOIN dw.dim_tempo    t  ON t.sk_tempo    = f.sk_tempo
+WHERE lj.tipo_canal = 'FISICA'
+  AND t.ano = 2025
+GROUP BY lj.nome, v.nome, v.cargo
+ORDER BY lj.nome, receita_liquida DESC;
+           loja            |  vendedor   |  cargo   | vendas | receita_liquida | ticket_medio 
+---------------------------+-------------+----------+--------+-----------------+--------------
+ Livraria Barra Shopping   | Vendedor 6  | Vendedor |     70 |        29296.45 |       418.52
+ Livraria Barra Shopping   | Vendedor 5  | Vendedor |     66 |        28736.03 |       435.39
+ Livraria Barra Shopping   | Vendedor 4  | Gerente  |     60 |        23949.61 |       399.16
+ Livraria Central Salvador | Vendedor 2  | Vendedor |     67 |        27601.27 |       411.96
+ Livraria Central Salvador | Vendedor 1  | Gerente  |     63 |        24332.20 |       386.23
+ Livraria Central Salvador | Vendedor 3  | Vendedor |     56 |        23786.02 |       424.75
+ Livraria Copacabana       | Vendedor 11 | Vendedor |     70 |        31965.55 |       456.65
+ Livraria Copacabana       | Vendedor 12 | Vendedor |     73 |        25681.05 |       351.80
+ Livraria Copacabana       | Vendedor 10 | Gerente  |     62 |        25051.15 |       404.05
+ Livraria Paulista         | Vendedor 9  | Vendedor |     72 |        32071.05 |       445.43
+ Livraria Paulista         | Vendedor 8  | Vendedor |     57 |        27543.84 |       483.23
+ Livraria Paulista         | Vendedor 7  | Gerente  |     52 |        20632.37 |       396.78
+ Livraria Savassi          | Vendedor 15 | Vendedor |     68 |        27259.63 |       400.88
+ Livraria Savassi          | Vendedor 13 | Gerente  |     53 |        24693.22 |       465.91
+ Livraria Savassi          | Vendedor 14 | Vendedor |     55 |        23273.77 |       423.16
+(15 linhas)
+
+SELECT COALESCE(lj.nome, 'Todas as lojas')          AS loja,
+       COALESCE(l.departamento, 'Todos os deptos')  AS departamento,
+       SUM(f.quantidade)                            AS livros_vendidos,
+       SUM(f.valor_liquido)                         AS receita_liquida
+FROM dw.fato_venda f
+JOIN dw.dim_tempo t  ON t.sk_tempo  = f.sk_tempo
+JOIN dw.dim_loja  lj ON lj.sk_loja  = f.sk_loja
+JOIN dw.dim_livro l  ON l.sk_livro  = f.sk_livro
+WHERE t.ano = 2025
+GROUP BY CUBE (lj.nome, l.departamento)
+ORDER BY GROUPING(lj.nome), lj.nome, GROUPING(l.departamento), receita_liquida DESC;
+            loja             |  departamento   | livros_vendidos | receita_liquida 
+-----------------------------+-----------------+-----------------+-----------------
+ Livraria Barra Shopping     | Literatura      |             257 |        26350.11
+ Livraria Barra Shopping     | Tecnologia      |             272 |        26017.89
+ Livraria Barra Shopping     | Negócios        |             136 |        12766.18
+ Livraria Barra Shopping     | Infantil        |              81 |         9505.18
+ Livraria Barra Shopping     | Acadêmico       |              69 |         7342.73
+ Livraria Barra Shopping     | Todos os deptos |             815 |        81982.09
+ Livraria Central Salvador   | Literatura      |             230 |        23774.29
+ Livraria Central Salvador   | Tecnologia      |             241 |        21042.60
+ Livraria Central Salvador   | Negócios        |             117 |        11758.63
+ Livraria Central Salvador   | Infantil        |              81 |        10473.69
+ Livraria Central Salvador   | Acadêmico       |              76 |         8670.28
+ Livraria Central Salvador   | Todos os deptos |             745 |        75719.49
+ Livraria Copacabana         | Literatura      |             228 |        24808.34
+ Livraria Copacabana         | Tecnologia      |             219 |        22019.01
+ Livraria Copacabana         | Negócios        |             164 |        15450.26
+ Livraria Copacabana         | Acadêmico       |              98 |        10546.08
+ Livraria Copacabana         | Infantil        |              76 |         9874.06
+ Livraria Copacabana         | Todos os deptos |             785 |        82697.75
+ Livraria Digital E-Commerce | Tecnologia      |             220 |        19596.34
+ Livraria Digital E-Commerce | Literatura      |             172 |        18958.50
+ Livraria Digital E-Commerce | Negócios        |             121 |        12811.11
+ Livraria Digital E-Commerce | Acadêmico       |              79 |         9791.56
+ Livraria Digital E-Commerce | Infantil        |              52 |         6913.91
+ Livraria Digital E-Commerce | Todos os deptos |             644 |        68071.42
+ Livraria Paulista           | Literatura      |             235 |        24312.45
+ Livraria Paulista           | Tecnologia      |             203 |        18710.45
+ Livraria Paulista           | Negócios        |             163 |        16728.48
+ Livraria Paulista           | Acadêmico       |              96 |        11223.86
+ Livraria Paulista           | Infantil        |              77 |         9272.02
+ Livraria Paulista           | Todos os deptos |             774 |        80247.26
+ Livraria Savassi            | Literatura      |             232 |        24429.44
+ Livraria Savassi            | Tecnologia      |             211 |        21796.84
+ Livraria Savassi            | Negócios        |             136 |        14007.78
+ Livraria Savassi            | Acadêmico       |              65 |         7609.94
+ Livraria Savassi            | Infantil        |              63 |         7382.62
+ Livraria Savassi            | Todos os deptos |             707 |        75226.62
+ Todas as lojas              | Literatura      |            1354 |       142633.13
+ Todas as lojas              | Tecnologia      |            1366 |       129183.13
+ Todas as lojas              | Negócios        |             837 |        83522.44
+ Todas as lojas              | Acadêmico       |             483 |        55184.45
+ Todas as lojas              | Infantil        |             430 |        53421.48
+ Todas as lojas              | Todos os deptos |            4470 |       463944.63
+(42 linhas)
+
+SELECT c.regiao,
+       c.estado,
+       c.cidade,
+       COUNT(DISTINCT c.id_origem)   AS clientes,
+       COUNT(DISTINCT f.num_venda)   AS pedidos,
+       SUM(f.valor_liquido)          AS receita_liquida
+FROM dw.fato_venda f
+JOIN dw.dim_loja    lj ON lj.sk_loja    = f.sk_loja
+JOIN dw.dim_cliente c  ON c.sk_cliente  = f.sk_cliente
+WHERE lj.tipo_canal = 'ONLINE'
+GROUP BY c.regiao, c.estado, c.cidade
+ORDER BY receita_liquida DESC;
+    regiao    | estado |     cidade     | clientes | pedidos | receita_liquida 
+--------------+--------+----------------+----------+---------+-----------------
+ Sudeste      | MG     | Belo Horizonte |       18 |      36 |        18624.52
+ Norte        | AM     | Manaus         |       18 |      38 |        16428.98
+ Sul          | RS     | Porto Alegre   |       19 |      42 |        15938.36
+ Sul          | PR     | Curitiba       |       16 |      33 |        14211.02
+ Nordeste     | PE     | Recife         |       15 |      35 |        13649.92
+ Sudeste      | SP     | São Paulo      |       18 |      32 |        13521.13
+ Nordeste     | CE     | Fortaleza      |       15 |      32 |        13487.18
+ Centro-Oeste | DF     | Brasília       |       18 |      29 |        13211.03
+ Sudeste      | RJ     | Rio De Janeiro |       15 |      32 |        12925.78
+ Nordeste     | BA     | Salvador       |       15 |      28 |        11427.54
+(10 linhas)
+
+SELECT t.trimestre,
+       l.departamento,
+       l.categoria,
+       SUM(f.quantidade)     AS livros_vendidos,
+       SUM(f.valor_liquido)  AS receita_liquida
+FROM dw.fato_venda f
+JOIN dw.dim_tempo t  ON t.sk_tempo = f.sk_tempo
+JOIN dw.dim_livro l  ON l.sk_livro = f.sk_livro
+JOIN dw.dim_loja  lj ON lj.sk_loja = f.sk_loja
+WHERE l.departamento IN ('Tecnologia', 'Negócios')
+  AND lj.regiao = 'Sudeste'
+  AND t.ano = 2026
+GROUP BY t.trimestre, l.departamento, l.categoria
+ORDER BY t.trimestre, l.departamento, receita_liquida DESC;
+ trimestre | departamento |        categoria        | livros_vendidos | receita_liquida 
+-----------+--------------+-------------------------+-----------------+-----------------
+         1 | Negócios     | Finanças Pessoais       |              47 |         4729.03
+         1 | Negócios     | Administração           |              48 |         3482.29
+         1 | Tecnologia   | Inteligência Artificial |              94 |         9910.36
+         1 | Tecnologia   | Banco de Dados          |              77 |         6770.44
+         1 | Tecnologia   | Engenharia de Software  |              68 |         5465.31
+         2 | Negócios     | Finanças Pessoais       |              83 |         8593.98
+         2 | Negócios     | Administração           |              64 |         5632.20
+         2 | Tecnologia   | Banco de Dados          |              86 |         8096.00
+         2 | Tecnologia   | Inteligência Artificial |              77 |         7973.74
+         2 | Tecnologia   | Engenharia de Software  |              76 |         5651.21
+         3 | Negócios     | Finanças Pessoais       |              96 |        11056.27
+         3 | Negócios     | Administração           |              89 |         8250.32
+         3 | Tecnologia   | Inteligência Artificial |              87 |         8583.29
+         3 | Tecnologia   | Banco de Dados          |              84 |         7879.50
+         3 | Tecnologia   | Engenharia de Software  |              86 |         6882.52
+         4 | Negócios     | Finanças Pessoais       |              49 |         5172.40
+         4 | Negócios     | Administração           |              38 |         3742.21
+         4 | Tecnologia   | Banco de Dados          |              76 |         6896.42
+         4 | Tecnologia   | Engenharia de Software  |              62 |         4346.89
+         4 | Tecnologia   | Inteligência Artificial |              49 |         4164.72
+(20 linhas)
+
+SELECT lj.nome               AS loja,
+       t.dia_semana,
+       p.descricao           AS pagamento,
+       COUNT(DISTINCT f.num_venda)  AS vendas,
+       SUM(f.valor_liquido)         AS receita_liquida
+FROM dw.fato_venda f
+JOIN dw.dim_tempo     t  ON t.sk_tempo     = f.sk_tempo
+JOIN dw.dim_loja      lj ON lj.sk_loja     = f.sk_loja
+JOIN dw.dim_pagamento p  ON p.sk_pagamento = f.sk_pagamento
+WHERE lj.tipo_canal = 'FISICA'
+  AND t.fim_de_semana
+  AND p.forma_pagamento IN ('PIX', 'CARTAO_CREDITO')
+GROUP BY lj.nome, t.num_dia_semana, t.dia_semana, p.descricao
+ORDER BY lj.nome, t.num_dia_semana, p.descricao;
+           loja            | dia_semana |     pagamento     | vendas | receita_liquida 
+---------------------------+------------+-------------------+--------+-----------------
+ Livraria Barra Shopping   | Sábado     | Cartão de crédito |     16 |         8242.00
+ Livraria Barra Shopping   | Sábado     | Pix               |      5 |          828.02
+ Livraria Barra Shopping   | Domingo    | Cartão de crédito |     16 |         6681.47
+ Livraria Barra Shopping   | Domingo    | Pix               |     10 |         3997.66
+ Livraria Central Salvador | Sábado     | Cartão de crédito |     12 |         4602.57
+ Livraria Central Salvador | Sábado     | Pix               |     11 |         4257.84
+ Livraria Central Salvador | Domingo    | Cartão de crédito |     18 |         6162.11
+ Livraria Central Salvador | Domingo    | Pix               |     17 |         6979.63
+ Livraria Copacabana       | Sábado     | Cartão de crédito |     14 |         5503.58
+ Livraria Copacabana       | Sábado     | Pix               |     19 |         7101.01
+ Livraria Copacabana       | Domingo    | Cartão de crédito |     15 |         5521.83
+ Livraria Copacabana       | Domingo    | Pix               |     14 |         5407.42
+ Livraria Paulista         | Sábado     | Cartão de crédito |     17 |         8216.50
+ Livraria Paulista         | Sábado     | Pix               |     10 |         4972.17
+ Livraria Paulista         | Domingo    | Cartão de crédito |     14 |         5924.68
+ Livraria Paulista         | Domingo    | Pix               |     15 |         7127.50
+ Livraria Savassi          | Sábado     | Cartão de crédito |     14 |         7237.90
+ Livraria Savassi          | Sábado     | Pix               |      8 |         2496.58
+ Livraria Savassi          | Domingo    | Cartão de crédito |      8 |         3028.61
+ Livraria Savassi          | Domingo    | Pix               |      8 |         3916.42
+(20 linhas)
+
+SELECT l.departamento,
+       SUM(f.valor_liquido) FILTER (WHERE t.ano = 2024) AS receita_2024,
+       SUM(f.valor_liquido) FILTER (WHERE t.ano = 2025) AS receita_2025,
+       SUM(f.valor_liquido) FILTER (WHERE t.ano = 2026) AS receita_2026,
+       ROUND(100.0 * (SUM(f.valor_liquido) FILTER (WHERE t.ano = 2026)
+                    - SUM(f.valor_liquido) FILTER (WHERE t.ano = 2025))
+             / NULLIF(SUM(f.valor_liquido) FILTER (WHERE t.ano = 2025), 0), 1) AS var_pct_2026_2025,
+       SUM(f.valor_liquido) AS receita_total
+FROM dw.fato_venda f
+JOIN dw.dim_tempo t ON t.sk_tempo = f.sk_tempo
+JOIN dw.dim_livro l ON l.sk_livro = f.sk_livro
+GROUP BY l.departamento
+ORDER BY receita_total DESC;
+ departamento | receita_2024 | receita_2025 | receita_2026 | var_pct_2026_2025 | receita_total 
+--------------+--------------+--------------+--------------+-------------------+---------------
+ Literatura   |     12540.59 |    142633.13 |    123163.58 |             -13.7 |     278337.30
+ Tecnologia   |      8089.82 |    129183.13 |    121777.95 |              -5.7 |     259050.90
+ Negócios     |      8231.14 |     83522.44 |     77860.10 |              -6.8 |     169613.68
+ Infantil     |      3407.53 |     53421.48 |     55978.78 |               4.8 |     112807.79
+ Acadêmico    |      2303.63 |     55184.45 |     40617.01 |             -26.4 |      98105.09
+(5 linhas)
+
+SELECT lj.nome        AS loja,
+       lj.tipo_canal,
+       ROUND(100.0 * SUM(f.valor_liquido) FILTER (WHERE p.forma_pagamento = 'PIX')            / SUM(f.valor_liquido), 1) AS pct_pix,
+       ROUND(100.0 * SUM(f.valor_liquido) FILTER (WHERE p.forma_pagamento = 'CARTAO_CREDITO') / SUM(f.valor_liquido), 1) AS pct_cartao,
+       ROUND(100.0 * SUM(f.valor_liquido) FILTER (WHERE p.forma_pagamento = 'BOLETO')         / SUM(f.valor_liquido), 1) AS pct_boleto,
+       ROUND(100.0 * SUM(f.valor_liquido) FILTER (WHERE p.forma_pagamento = 'DINHEIRO')       / SUM(f.valor_liquido), 1) AS pct_dinheiro,
+       SUM(f.valor_liquido) AS receita_liquida
+FROM dw.fato_venda f
+JOIN dw.dim_loja      lj ON lj.sk_loja     = f.sk_loja
+JOIN dw.dim_pagamento p  ON p.sk_pagamento = f.sk_pagamento
+GROUP BY lj.nome, lj.tipo_canal
+ORDER BY lj.tipo_canal, receita_liquida DESC;
+            loja             | tipo_canal | pct_pix | pct_cartao | pct_boleto | pct_dinheiro | receita_liquida 
+-----------------------------+------------+---------+------------+------------+--------------+-----------------
+ Livraria Copacabana         | FISICA     |    25.7 |       21.8 |       28.4 |         24.0 |       161587.61
+ Livraria Barra Shopping     | FISICA     |    18.0 |       30.6 |       26.8 |         24.7 |       160358.73
+ Livraria Central Salvador   | FISICA     |    22.1 |       29.3 |       30.3 |         18.2 |       153683.62
+ Livraria Paulista           | FISICA     |    22.8 |       29.6 |       22.7 |         24.8 |       153040.22
+ Livraria Savassi            | FISICA     |    21.9 |       25.6 |       28.0 |         24.5 |       145819.12
+ Livraria Digital E-Commerce | ONLINE     |    28.5 |       25.1 |       20.6 |         25.8 |       143425.46
+(6 linhas)
+
+SELECT EXTRACT(YEAR FROM v.data_hora)::INT             AS ano,
+       c.departamento,
+       UPPER(TRIM(lj.estado))                          AS estado,
+       SUM(iv.quantidade)                              AS quantidade,
+       SUM(iv.quantidade * iv.preco_unitario - iv.desconto) AS receita_liquida
+FROM public.item_venda iv
+JOIN public.venda     v  ON v.id  = iv.venda_id
+JOIN public.livro     l  ON l.id  = iv.livro_id
+JOIN public.categoria c  ON c.id  = l.categoria_id
+JOIN public.loja      lj ON lj.id = v.loja_id
+GROUP BY 1, 2, 3
+ORDER BY 1, 2, 3;
+ ano  | departamento | estado | quantidade | receita_liquida 
+------+--------------+--------+------------+-----------------
+ 2024 | Acadêmico    | BA     |          8 |          999.56
+ 2024 | Acadêmico    | MG     |          2 |          227.80
+ 2024 | Acadêmico    | RJ     |          5 |          412.00
+ 2024 | Acadêmico    | SP     |          7 |          664.27
+ 2024 | Infantil     | BA     |          8 |         1100.20
+ 2024 | Infantil     | MG     |          7 |          905.61
+ 2024 | Infantil     | RJ     |          5 |          399.56
+ 2024 | Infantil     | SP     |          9 |         1002.16
+ 2024 | Literatura   | BA     |         41 |         4304.82
+ 2024 | Literatura   | MG     |         13 |         1719.21
+ 2024 | Literatura   | RJ     |         20 |         2343.42
+ 2024 | Literatura   | SP     |         40 |         4173.14
+ 2024 | Negócios     | BA     |         44 |         5005.53
+ 2024 | Negócios     | MG     |          6 |          462.90
+ 2024 | Negócios     | RJ     |         12 |         1069.08
+ 2024 | Negócios     | SP     |         20 |         1693.63
+ 2024 | Tecnologia   | BA     |         22 |         1636.88
+ 2024 | Tecnologia   | MG     |         12 |          949.22
+ 2024 | Tecnologia   | RJ     |         23 |         2008.35
+ 2024 | Tecnologia   | SP     |         37 |         3495.37
+ 2025 | Acadêmico    | BA     |        145 |        16013.01
+ 2025 | Acadêmico    | MG     |         65 |         7609.94
+ 2025 | Acadêmico    | RJ     |         98 |        10546.08
+ 2025 | Acadêmico    | SP     |        175 |        21015.42
+ 2025 | Infantil     | BA     |        162 |        19978.87
+ 2025 | Infantil     | MG     |         63 |         7382.62
+ 2025 | Infantil     | RJ     |         76 |         9874.06
+ 2025 | Infantil     | SP     |        129 |        16185.93
+ 2025 | Literatura   | BA     |        487 |        50124.40
+ 2025 | Literatura   | MG     |        232 |        24429.44
+ 2025 | Literatura   | RJ     |        228 |        24808.34
+ 2025 | Literatura   | SP     |        407 |        43270.95
+ 2025 | Negócios     | BA     |        253 |        24524.81
+ 2025 | Negócios     | MG     |        136 |        14007.78
+ 2025 | Negócios     | RJ     |        164 |        15450.26
+ 2025 | Negócios     | SP     |        284 |        29539.59
+ 2025 | Tecnologia   | BA     |        513 |        47060.49
+ 2025 | Tecnologia   | MG     |        211 |        21796.84
+ 2025 | Tecnologia   | RJ     |        219 |        22019.01
+ 2025 | Tecnologia   | SP     |        423 |        38306.79
+ 2026 | Acadêmico    | BA     |        124 |        14450.61
+ 2026 | Acadêmico    | MG     |         67 |         7632.99
+ 2026 | Acadêmico    | RJ     |         66 |         7087.70
+ 2026 | Acadêmico    | SP     |        105 |        11445.71
+ 2026 | Infantil     | BA     |        159 |        19937.79
+ 2026 | Infantil     | MG     |         69 |         8935.58
+ 2026 | Infantil     | RJ     |         64 |         7988.08
+ 2026 | Infantil     | SP     |        148 |        19117.33
+ 2026 | Literatura   | BA     |        405 |        42546.43
+ 2026 | Literatura   | MG     |        200 |        19946.19
+ 2026 | Literatura   | RJ     |        202 |        22508.53
+ 2026 | Literatura   | SP     |        362 |        38162.43
+ 2026 | Negócios     | BA     |        283 |        27201.40
+ 2026 | Negócios     | MG     |        122 |        12374.65
+ 2026 | Negócios     | RJ     |        131 |        12699.40
+ 2026 | Negócios     | SP     |        261 |        25584.65
+ 2026 | Tecnologia   | BA     |        409 |        39157.55
+ 2026 | Tecnologia   | MG     |        226 |        17438.35
+ 2026 | Tecnologia   | RJ     |        236 |        22373.74
+ 2026 | Tecnologia   | SP     |        460 |        42808.31
+(60 linhas)
+
+SELECT t.ano,
+       l.departamento,
+       lj.estado,
+       SUM(f.quantidade)     AS quantidade,
+       SUM(f.valor_liquido)  AS receita_liquida
+FROM dw.fato_venda f
+JOIN dw.dim_tempo t  ON t.sk_tempo = f.sk_tempo
+JOIN dw.dim_livro l  ON l.sk_livro = f.sk_livro
+JOIN dw.dim_loja  lj ON lj.sk_loja = f.sk_loja
+GROUP BY t.ano, l.departamento, lj.estado
+ORDER BY t.ano, l.departamento, lj.estado;
+ ano  | departamento | estado | quantidade | receita_liquida 
+------+--------------+--------+------------+-----------------
+ 2024 | Acadêmico    | BA     |          8 |          999.56
+ 2024 | Acadêmico    | MG     |          2 |          227.80
+ 2024 | Acadêmico    | RJ     |          5 |          412.00
+ 2024 | Acadêmico    | SP     |          7 |          664.27
+ 2024 | Infantil     | BA     |          8 |         1100.20
+ 2024 | Infantil     | MG     |          7 |          905.61
+ 2024 | Infantil     | RJ     |          5 |          399.56
+ 2024 | Infantil     | SP     |          9 |         1002.16
+ 2024 | Literatura   | BA     |         41 |         4304.82
+ 2024 | Literatura   | MG     |         13 |         1719.21
+ 2024 | Literatura   | RJ     |         20 |         2343.42
+ 2024 | Literatura   | SP     |         40 |         4173.14
+ 2024 | Negócios     | BA     |         44 |         5005.53
+ 2024 | Negócios     | MG     |          6 |          462.90
+ 2024 | Negócios     | RJ     |         12 |         1069.08
+ 2024 | Negócios     | SP     |         20 |         1693.63
+ 2024 | Tecnologia   | BA     |         22 |         1636.88
+ 2024 | Tecnologia   | MG     |         12 |          949.22
+ 2024 | Tecnologia   | RJ     |         23 |         2008.35
+ 2024 | Tecnologia   | SP     |         37 |         3495.37
+ 2025 | Acadêmico    | BA     |        145 |        16013.01
+ 2025 | Acadêmico    | MG     |         65 |         7609.94
+ 2025 | Acadêmico    | RJ     |         98 |        10546.08
+ 2025 | Acadêmico    | SP     |        175 |        21015.42
+ 2025 | Infantil     | BA     |        162 |        19978.87
+ 2025 | Infantil     | MG     |         63 |         7382.62
+ 2025 | Infantil     | RJ     |         76 |         9874.06
+ 2025 | Infantil     | SP     |        129 |        16185.93
+ 2025 | Literatura   | BA     |        487 |        50124.40
+ 2025 | Literatura   | MG     |        232 |        24429.44
+ 2025 | Literatura   | RJ     |        228 |        24808.34
+ 2025 | Literatura   | SP     |        407 |        43270.95
+ 2025 | Negócios     | BA     |        253 |        24524.81
+ 2025 | Negócios     | MG     |        136 |        14007.78
+ 2025 | Negócios     | RJ     |        164 |        15450.26
+ 2025 | Negócios     | SP     |        284 |        29539.59
+ 2025 | Tecnologia   | BA     |        513 |        47060.49
+ 2025 | Tecnologia   | MG     |        211 |        21796.84
+ 2025 | Tecnologia   | RJ     |        219 |        22019.01
+ 2025 | Tecnologia   | SP     |        423 |        38306.79
+ 2026 | Acadêmico    | BA     |        124 |        14450.61
+ 2026 | Acadêmico    | MG     |         67 |         7632.99
+ 2026 | Acadêmico    | RJ     |         66 |         7087.70
+ 2026 | Acadêmico    | SP     |        105 |        11445.71
+ 2026 | Infantil     | BA     |        159 |        19937.79
+ 2026 | Infantil     | MG     |         69 |         8935.58
+ 2026 | Infantil     | RJ     |         64 |         7988.08
+ 2026 | Infantil     | SP     |        148 |        19117.33
+ 2026 | Literatura   | BA     |        405 |        42546.43
+ 2026 | Literatura   | MG     |        200 |        19946.19
+ 2026 | Literatura   | RJ     |        202 |        22508.53
+ 2026 | Literatura   | SP     |        362 |        38162.43
+ 2026 | Negócios     | BA     |        283 |        27201.40
+ 2026 | Negócios     | MG     |        122 |        12374.65
+ 2026 | Negócios     | RJ     |        131 |        12699.40
+ 2026 | Negócios     | SP     |        261 |        25584.65
+ 2026 | Tecnologia   | BA     |        409 |        39157.55
+ 2026 | Tecnologia   | MG     |        226 |        17438.35
+ 2026 | Tecnologia   | RJ     |        236 |        22373.74
+ 2026 | Tecnologia   | SP     |        460 |        42808.31
+(60 linhas)
+
+SELECT t.ano,
+       d.nome                AS departamento,
+       e.sigla               AS estado,
+       SUM(f.quantidade)     AS quantidade,
+       SUM(f.valor_liquido)  AS receita_liquida
+FROM dw_floco.fato_venda f
+JOIN dw_floco.dim_tempo        t  ON t.sk_tempo        = f.sk_tempo
+JOIN dw_floco.dim_livro        l  ON l.sk_livro        = f.sk_livro
+JOIN dw_floco.dim_categoria    c  ON c.sk_categoria    = l.sk_categoria
+JOIN dw_floco.dim_departamento d  ON d.sk_departamento = c.sk_departamento
+JOIN dw_floco.dim_loja         lj ON lj.sk_loja        = f.sk_loja
+JOIN dw_floco.dim_cidade       ci ON ci.sk_cidade      = lj.sk_cidade
+JOIN dw_floco.dim_estado       e  ON e.sk_estado       = ci.sk_estado
+GROUP BY t.ano, d.nome, e.sigla
+ORDER BY t.ano, d.nome, e.sigla;
+ ano  | departamento | estado | quantidade | receita_liquida 
+------+--------------+--------+------------+-----------------
+ 2024 | Acadêmico    | BA     |          8 |          999.56
+ 2024 | Acadêmico    | MG     |          2 |          227.80
+ 2024 | Acadêmico    | RJ     |          5 |          412.00
+ 2024 | Acadêmico    | SP     |          7 |          664.27
+ 2024 | Infantil     | BA     |          8 |         1100.20
+ 2024 | Infantil     | MG     |          7 |          905.61
+ 2024 | Infantil     | RJ     |          5 |          399.56
+ 2024 | Infantil     | SP     |          9 |         1002.16
+ 2024 | Literatura   | BA     |         41 |         4304.82
+ 2024 | Literatura   | MG     |         13 |         1719.21
+ 2024 | Literatura   | RJ     |         20 |         2343.42
+ 2024 | Literatura   | SP     |         40 |         4173.14
+ 2024 | Negócios     | BA     |         44 |         5005.53
+ 2024 | Negócios     | MG     |          6 |          462.90
+ 2024 | Negócios     | RJ     |         12 |         1069.08
+ 2024 | Negócios     | SP     |         20 |         1693.63
+ 2024 | Tecnologia   | BA     |         22 |         1636.88
+ 2024 | Tecnologia   | MG     |         12 |          949.22
+ 2024 | Tecnologia   | RJ     |         23 |         2008.35
+ 2024 | Tecnologia   | SP     |         37 |         3495.37
+ 2025 | Acadêmico    | BA     |        145 |        16013.01
+ 2025 | Acadêmico    | MG     |         65 |         7609.94
+ 2025 | Acadêmico    | RJ     |         98 |        10546.08
+ 2025 | Acadêmico    | SP     |        175 |        21015.42
+ 2025 | Infantil     | BA     |        162 |        19978.87
+ 2025 | Infantil     | MG     |         63 |         7382.62
+ 2025 | Infantil     | RJ     |         76 |         9874.06
+ 2025 | Infantil     | SP     |        129 |        16185.93
+ 2025 | Literatura   | BA     |        487 |        50124.40
+ 2025 | Literatura   | MG     |        232 |        24429.44
+ 2025 | Literatura   | RJ     |        228 |        24808.34
+ 2025 | Literatura   | SP     |        407 |        43270.95
+ 2025 | Negócios     | BA     |        253 |        24524.81
+ 2025 | Negócios     | MG     |        136 |        14007.78
+ 2025 | Negócios     | RJ     |        164 |        15450.26
+ 2025 | Negócios     | SP     |        284 |        29539.59
+ 2025 | Tecnologia   | BA     |        513 |        47060.49
+ 2025 | Tecnologia   | MG     |        211 |        21796.84
+ 2025 | Tecnologia   | RJ     |        219 |        22019.01
+ 2025 | Tecnologia   | SP     |        423 |        38306.79
+ 2026 | Acadêmico    | BA     |        124 |        14450.61
+ 2026 | Acadêmico    | MG     |         67 |         7632.99
+ 2026 | Acadêmico    | RJ     |         66 |         7087.70
+ 2026 | Acadêmico    | SP     |        105 |        11445.71
+ 2026 | Infantil     | BA     |        159 |        19937.79
+ 2026 | Infantil     | MG     |         69 |         8935.58
+ 2026 | Infantil     | RJ     |         64 |         7988.08
+ 2026 | Infantil     | SP     |        148 |        19117.33
+ 2026 | Literatura   | BA     |        405 |        42546.43
+ 2026 | Literatura   | MG     |        200 |        19946.19
+ 2026 | Literatura   | RJ     |        202 |        22508.53
+ 2026 | Literatura   | SP     |        362 |        38162.43
+ 2026 | Negócios     | BA     |        283 |        27201.40
+ 2026 | Negócios     | MG     |        122 |        12374.65
+ 2026 | Negócios     | RJ     |        131 |        12699.40
+ 2026 | Negócios     | SP     |        261 |        25584.65
+ 2026 | Tecnologia   | BA     |        409 |        39157.55
+ 2026 | Tecnologia   | MG     |        226 |        17438.35
+ 2026 | Tecnologia   | RJ     |        236 |        22373.74
+ 2026 | Tecnologia   | SP     |        460 |        42808.31
+(60 linhas)
+
+SELECT EXTRACT(YEAR FROM v.data_hora)::INT     AS ano,
+       EXTRACT(QUARTER FROM v.data_hora)::INT  AS trimestre,
+       lj.tipo_canal,
+       SUM(iv.quantidade * iv.preco_unitario - iv.desconto) AS receita_liquida
+FROM public.item_venda iv
+JOIN public.venda v  ON v.id  = iv.venda_id
+JOIN public.loja  lj ON lj.id = v.loja_id
+GROUP BY ROLLUP (1, 2, 3)
+ORDER BY 1, 2, 3;
+ ano  | trimestre | tipo_canal | receita_liquida 
+------+-----------+------------+-----------------
+ 2024 |         4 | FISICA     |        28948.10
+ 2024 |         4 | ONLINE     |         5624.61
+ 2024 |         4 |            |        34572.71
+ 2024 |           |            |        34572.71
+ 2025 |         1 | FISICA     |        97793.37
+ 2025 |         1 | ONLINE     |        14996.40
+ 2025 |         1 |            |       112789.77
+ 2025 |         2 | FISICA     |        94485.66
+ 2025 |         2 | ONLINE     |        25200.07
+ 2025 |         2 |            |       119685.73
+ 2025 |         3 | FISICA     |        97355.44
+ 2025 |         3 | ONLINE     |        13594.14
+ 2025 |         3 |            |       110949.58
+ 2025 |         4 | FISICA     |       106238.74
+ 2025 |         4 | ONLINE     |        14280.81
+ 2025 |         4 |            |       120519.55
+ 2025 |           |            |       463944.63
+ 2026 |         1 | FISICA     |        98324.43
+ 2026 |         1 | ONLINE     |        15896.02
+ 2026 |         1 |            |       114220.45
+ 2026 |         2 | FISICA     |        93701.91
+ 2026 |         2 | ONLINE     |        17055.02
+ 2026 |         2 |            |       110756.93
+ 2026 |         3 | FISICA     |        91548.25
+ 2026 |         3 | ONLINE     |        25471.76
+ 2026 |         3 |            |       117020.01
+ 2026 |         4 | FISICA     |        66093.40
+ 2026 |         4 | ONLINE     |        11306.63
+ 2026 |         4 |            |        77400.03
+ 2026 |           |            |       419397.42
+      |           |            |       917914.76
+(31 linhas)
+
+SELECT t.ano, t.trimestre, lj.tipo_canal,
+       SUM(f.valor_liquido) AS receita_liquida
+FROM dw.fato_venda f
+JOIN dw.dim_tempo t  ON t.sk_tempo = f.sk_tempo
+JOIN dw.dim_loja  lj ON lj.sk_loja = f.sk_loja
+GROUP BY ROLLUP (t.ano, t.trimestre, lj.tipo_canal)
+ORDER BY 1, 2, 3;
+ ano  | trimestre | tipo_canal | receita_liquida 
+------+-----------+------------+-----------------
+ 2024 |         4 | FISICA     |        28948.10
+ 2024 |         4 | ONLINE     |         5624.61
+ 2024 |         4 |            |        34572.71
+ 2024 |           |            |        34572.71
+ 2025 |         1 | FISICA     |        97793.37
+ 2025 |         1 | ONLINE     |        14996.40
+ 2025 |         1 |            |       112789.77
+ 2025 |         2 | FISICA     |        94485.66
+ 2025 |         2 | ONLINE     |        25200.07
+ 2025 |         2 |            |       119685.73
+ 2025 |         3 | FISICA     |        97355.44
+ 2025 |         3 | ONLINE     |        13594.14
+ 2025 |         3 |            |       110949.58
+ 2025 |         4 | FISICA     |       106238.74
+ 2025 |         4 | ONLINE     |        14280.81
+ 2025 |         4 |            |       120519.55
+ 2025 |           |            |       463944.63
+ 2026 |         1 | FISICA     |        98324.43
+ 2026 |         1 | ONLINE     |        15896.02
+ 2026 |         1 |            |       114220.45
+ 2026 |         2 | FISICA     |        93701.91
+ 2026 |         2 | ONLINE     |        17055.02
+ 2026 |         2 |            |       110756.93
+ 2026 |         3 | FISICA     |        91548.25
+ 2026 |         3 | ONLINE     |        25471.76
+ 2026 |         3 |            |       117020.01
+ 2026 |         4 | FISICA     |        66093.40
+ 2026 |         4 | ONLINE     |        11306.63
+ 2026 |         4 |            |        77400.03
+ 2026 |           |            |       419397.42
+      |           |            |       917914.76
+(31 linhas)
+
+SELECT t.ano, t.trimestre, lj.tipo_canal,
+       SUM(f.valor_liquido) AS receita_liquida
+FROM dw_floco.fato_venda f
+JOIN dw_floco.dim_tempo t  ON t.sk_tempo = f.sk_tempo
+JOIN dw_floco.dim_loja  lj ON lj.sk_loja = f.sk_loja
+GROUP BY ROLLUP (t.ano, t.trimestre, lj.tipo_canal)
+ORDER BY 1, 2, 3;
+ ano  | trimestre | tipo_canal | receita_liquida 
+------+-----------+------------+-----------------
+ 2024 |         4 | FISICA     |        28948.10
+ 2024 |         4 | ONLINE     |         5624.61
+ 2024 |         4 |            |        34572.71
+ 2024 |           |            |        34572.71
+ 2025 |         1 | FISICA     |        97793.37
+ 2025 |         1 | ONLINE     |        14996.40
+ 2025 |         1 |            |       112789.77
+ 2025 |         2 | FISICA     |        94485.66
+ 2025 |         2 | ONLINE     |        25200.07
+ 2025 |         2 |            |       119685.73
+ 2025 |         3 | FISICA     |        97355.44
+ 2025 |         3 | ONLINE     |        13594.14
+ 2025 |         3 |            |       110949.58
+ 2025 |         4 | FISICA     |       106238.74
+ 2025 |         4 | ONLINE     |        14280.81
+ 2025 |         4 |            |       120519.55
+ 2025 |           |            |       463944.63
+ 2026 |         1 | FISICA     |        98324.43
+ 2026 |         1 | ONLINE     |        15896.02
+ 2026 |         1 |            |       114220.45
+ 2026 |         2 | FISICA     |        93701.91
+ 2026 |         2 | ONLINE     |        17055.02
+ 2026 |         2 |            |       110756.93
+ 2026 |         3 | FISICA     |        91548.25
+ 2026 |         3 | ONLINE     |        25471.76
+ 2026 |         3 |            |       117020.01
+ 2026 |         4 | FISICA     |        66093.40
+ 2026 |         4 | ONLINE     |        11306.63
+ 2026 |         4 |            |        77400.03
+ 2026 |           |            |       419397.42
+      |           |            |       917914.76
+(31 linhas)
+

@@ -1,0 +1,316 @@
+se_comprar,entao_compra,qtd_antecedente,qtd_consequente,vendas_com_a_regra,support,confidence,lift,antecedent support,consequent support
+Crônicas de Ficção Científica Vol. 94 + Fundamentos de Administração Vol. 96,Histórias de Fantasia Vol. 95,2,1,9,0.0041,1.0,75.8621,0.0041,0.0132
+Histórias de Fantasia Vol. 95,Crônicas de Ficção Científica Vol. 94 + Fundamentos de Administração Vol. 96,1,2,9,0.0041,0.3103,75.8621,0.0132,0.0041
+Guia Prático de Fantasia Vol. 55 + Tópicos Avançados em Finanças Pessoais Vol. 57,Introdução a Administração Vol. 56,2,1,9,0.0041,1.0,62.8571,0.0041,0.0159
+Guia Prático de Finanças Pessoais Vol. 97 + Tópicos Avançados em Literatura Infantil Vol. 99,Introdução a Direito Civil Vol. 98,2,1,9,0.0041,1.0,62.8571,0.0041,0.0159
+Histórias de Literatura Infantil Vol. 59 + Tópicos Avançados em Finanças Pessoais Vol. 57,Crônicas de Direito Civil Vol. 58,2,1,12,0.0055,1.0,61.1111,0.0055,0.0164
+Histórias de Romance Brasileiro Vol. 83 + Tópicos Avançados em Banco de Dados Vol. 81,Crônicas de Inteligência Artificial Vol. 82,2,1,10,0.0045,1.0,61.1111,0.0045,0.0164
+Fundamentos de Engenharia de Software Vol. 60 + Introdução a Inteligência Artificial Vol. 62,Guia Prático de Banco de Dados Vol. 61,2,1,9,0.0041,1.0,61.1111,0.0041,0.0164
+Guia Prático de Finanças Pessoais Vol. 37 + Tópicos Avançados em Literatura Infantil Vol. 39,Introdução a Direito Civil Vol. 38,2,1,11,0.005,1.0,61.1111,0.005,0.0164
+Guia Prático de Romance Brasileiro Vol. 43 + Tópicos Avançados em Fantasia Vol. 45,Introdução a Ficção Científica Vol. 44,2,1,9,0.0041,1.0,61.1111,0.0041,0.0164
+Introdução a Direito Civil Vol. 38,Guia Prático de Finanças Pessoais Vol. 37 + Tópicos Avançados em Literatura Infantil Vol. 39,1,2,11,0.005,0.3056,61.1111,0.0164,0.005
+Crônicas de Direito Civil Vol. 58,Histórias de Literatura Infantil Vol. 59 + Tópicos Avançados em Finanças Pessoais Vol. 57,1,2,12,0.0055,0.3333,61.1111,0.0164,0.0055
+Histórias de Finanças Pessoais Vol. 47 + Tópicos Avançados em Fantasia Vol. 45,Crônicas de Administração Vol. 46,2,1,12,0.0055,1.0,59.4595,0.0055,0.0168
+Crônicas de Direito Civil Vol. 118 + Introdução a Administração Vol. 116,Tópicos Avançados em Finanças Pessoais Vol. 117,2,1,11,0.005,1.0,59.4595,0.005,0.0168
+Fundamentos de Inteligência Artificial Vol. 102 + Introdução a Ficção Científica Vol. 104,Guia Prático de Romance Brasileiro Vol. 103,2,1,13,0.0059,1.0,59.4595,0.0059,0.0168
+Crônicas de Administração Vol. 46,Histórias de Finanças Pessoais Vol. 47 + Tópicos Avançados em Fantasia Vol. 45,1,2,12,0.0055,0.3243,59.4595,0.0168,0.0055
+Guia Prático de Romance Brasileiro Vol. 103,Fundamentos de Inteligência Artificial Vol. 102 + Introdução a Ficção Científica Vol. 104,1,2,13,0.0059,0.3514,59.4595,0.0168,0.0059
+Guia Prático de Finanças Pessoais Vol. 7 + Tópicos Avançados em Literatura Infantil Vol. 9,Introdução a Direito Civil Vol. 8,2,1,11,0.005,1.0,56.4103,0.005,0.0177
+Guia Prático de Literatura Infantil Vol. 109 + Tópicos Avançados em Banco de Dados Vol. 111,Introdução a Engenharia de Software Vol. 110,2,1,9,0.0041,1.0,56.4103,0.0041,0.0177
+Guia Prático de Banco de Dados Vol. 31 + Histórias de Literatura Infantil Vol. 29,Fundamentos de Engenharia de Software Vol. 30,2,1,9,0.0041,1.0,55.0,0.0041,0.0182
+Crônicas de Direito Civil Vol. 88 + Fundamentos de Engenharia de Software Vol. 90,Histórias de Literatura Infantil Vol. 89,2,1,9,0.0041,1.0,53.6585,0.0041,0.0186
+Guia Prático de Banco de Dados Vol. 91 + Histórias de Literatura Infantil Vol. 89,Fundamentos de Engenharia de Software Vol. 90,2,1,9,0.0041,1.0,53.6585,0.0041,0.0186
+Guia Prático de Banco de Dados Vol. 61 + Histórias de Literatura Infantil Vol. 59,Fundamentos de Engenharia de Software Vol. 60,2,1,9,0.0041,1.0,52.381,0.0041,0.0191
+Guia Prático de Literatura Infantil Vol. 79 + Tópicos Avançados em Banco de Dados Vol. 81,Introdução a Engenharia de Software Vol. 80,2,1,9,0.0041,1.0,52.381,0.0041,0.0191
+Fundamentos de Administração Vol. 6 + Introdução a Direito Civil Vol. 8,Guia Prático de Finanças Pessoais Vol. 7,2,1,9,0.0041,1.0,48.8889,0.0041,0.0205
+Guia Prático de Finanças Pessoais Vol. 67 + Histórias de Fantasia Vol. 65,Fundamentos de Administração Vol. 66,2,1,10,0.0045,1.0,47.8261,0.0045,0.0209
+Introdução a Direito Civil Vol. 98,Guia Prático de Finanças Pessoais Vol. 97,1,1,22,0.01,0.6286,43.2143,0.0159,0.0145
+Guia Prático de Finanças Pessoais Vol. 97,Introdução a Direito Civil Vol. 98,1,1,22,0.01,0.6875,43.2143,0.0145,0.0159
+Histórias de Fantasia Vol. 95,Crônicas de Ficção Científica Vol. 94,1,1,22,0.01,0.7586,41.7241,0.0132,0.0182
+Crônicas de Ficção Científica Vol. 94,Histórias de Fantasia Vol. 95,1,1,22,0.01,0.55,41.7241,0.0182,0.0132
+Histórias de Finanças Pessoais Vol. 77,Fundamentos de Direito Civil Vol. 78,1,1,13,0.0059,0.619,41.2698,0.0095,0.015
+Fundamentos de Direito Civil Vol. 78,Histórias de Finanças Pessoais Vol. 77,1,1,13,0.0059,0.3939,41.2698,0.015,0.0095
+Fundamentos de Administração Vol. 96 + Histórias de Fantasia Vol. 95,Crônicas de Ficção Científica Vol. 94,2,1,9,0.0041,0.75,41.25,0.0055,0.0182
+Histórias de Finanças Pessoais Vol. 107,Crônicas de Administração Vol. 106,1,1,16,0.0073,0.6154,41.0256,0.0118,0.015
+Crônicas de Administração Vol. 106,Histórias de Finanças Pessoais Vol. 107,1,1,16,0.0073,0.4848,41.0256,0.015,0.0118
+Introdução a Direito Civil Vol. 38 + Tópicos Avançados em Literatura Infantil Vol. 39,Guia Prático de Finanças Pessoais Vol. 37,2,1,11,0.005,0.6471,40.6723,0.0077,0.0159
+Guia Prático de Finanças Pessoais Vol. 37,Introdução a Direito Civil Vol. 38 + Tópicos Avançados em Literatura Infantil Vol. 39,1,2,11,0.005,0.3143,40.6723,0.0159,0.0077
+Introdução a Administração Vol. 26,Guia Prático de Fantasia Vol. 25,1,1,16,0.0073,0.5714,40.553,0.0127,0.0141
+Guia Prático de Fantasia Vol. 25,Introdução a Administração Vol. 26,1,1,16,0.0073,0.5161,40.553,0.0141,0.0127
+Guia Prático de Finanças Pessoais Vol. 37,Introdução a Direito Civil Vol. 38,1,1,23,0.0105,0.6571,40.1587,0.0159,0.0164
+Introdução a Direito Civil Vol. 38,Guia Prático de Finanças Pessoais Vol. 37,1,1,23,0.0105,0.6389,40.1587,0.0164,0.0159
+Guia Prático de Romance Brasileiro Vol. 103,Fundamentos de Inteligência Artificial Vol. 102,1,1,29,0.0132,0.7838,40.1006,0.0168,0.0195
+Fundamentos de Inteligência Artificial Vol. 102,Guia Prático de Romance Brasileiro Vol. 103,1,1,29,0.0132,0.6744,40.1006,0.0195,0.0168
+Tópicos Avançados em Fantasia Vol. 15,Crônicas de Administração Vol. 16,1,1,17,0.0077,0.5,39.2857,0.0155,0.0127
+Crônicas de Administração Vol. 16,Tópicos Avançados em Fantasia Vol. 15,1,1,17,0.0077,0.6071,39.2857,0.0127,0.0155
+Guia Prático de Fantasia Vol. 55,Introdução a Administração Vol. 56,1,1,21,0.0095,0.6,37.7143,0.0159,0.0159
+Introdução a Administração Vol. 56,Guia Prático de Fantasia Vol. 55,1,1,21,0.0095,0.6,37.7143,0.0159,0.0159
+Introdução a Ficção Científica Vol. 74,Tópicos Avançados em Fantasia Vol. 75,1,1,17,0.0077,0.5312,37.7016,0.0145,0.0141
+Tópicos Avançados em Fantasia Vol. 75,Introdução a Ficção Científica Vol. 74,1,1,17,0.0077,0.5484,37.7016,0.0141,0.0145
+Histórias de Finanças Pessoais Vol. 77,Crônicas de Administração Vol. 76,1,1,10,0.0045,0.4762,37.415,0.0095,0.0127
+Crônicas de Administração Vol. 76,Histórias de Finanças Pessoais Vol. 77,1,1,10,0.0045,0.3571,37.415,0.0127,0.0095
+Introdução a Inteligência Artificial Vol. 62,Tópicos Avançados em Romance Brasileiro Vol. 63,1,1,15,0.0068,0.4412,37.3303,0.0155,0.0118
+Tópicos Avançados em Romance Brasileiro Vol. 63,Introdução a Inteligência Artificial Vol. 62,1,1,15,0.0068,0.5769,37.3303,0.0118,0.0155
+Fundamentos de Inteligência Artificial Vol. 102,Guia Prático de Romance Brasileiro Vol. 103 + Introdução a Ficção Científica Vol. 104,1,2,13,0.0059,0.3023,36.9509,0.0195,0.0082
+Guia Prático de Romance Brasileiro Vol. 103 + Introdução a Ficção Científica Vol. 104,Fundamentos de Inteligência Artificial Vol. 102,2,1,13,0.0059,0.7222,36.9509,0.0082,0.0195
+Fundamentos de Administração Vol. 96,Histórias de Fantasia Vol. 95,1,1,12,0.0055,0.48,36.4138,0.0114,0.0132
+Histórias de Fantasia Vol. 95,Fundamentos de Administração Vol. 96,1,1,12,0.0055,0.4138,36.4138,0.0132,0.0114
+Tópicos Avançados em Finanças Pessoais Vol. 87,Crônicas de Direito Civil Vol. 88,1,1,20,0.0091,0.6452,36.3937,0.0141,0.0177
+Crônicas de Direito Civil Vol. 88,Tópicos Avançados em Finanças Pessoais Vol. 87,1,1,20,0.0091,0.5128,36.3937,0.0177,0.0141
+Histórias de Romance Brasileiro Vol. 53,Fundamentos de Ficção Científica Vol. 54,1,1,15,0.0068,0.4286,36.2637,0.0159,0.0118
+Fundamentos de Ficção Científica Vol. 54,Histórias de Romance Brasileiro Vol. 53,1,1,15,0.0068,0.5769,36.2637,0.0118,0.0159
+Fundamentos de Direito Civil Vol. 108,Histórias de Finanças Pessoais Vol. 107,1,1,9,0.0041,0.4286,36.2637,0.0095,0.0118
+Histórias de Finanças Pessoais Vol. 107,Fundamentos de Direito Civil Vol. 108,1,1,9,0.0041,0.3462,36.2637,0.0118,0.0095
+Fundamentos de Ficção Científica Vol. 24,Histórias de Romance Brasileiro Vol. 23,1,1,19,0.0086,0.5758,36.1905,0.015,0.0159
+Histórias de Romance Brasileiro Vol. 23,Fundamentos de Ficção Científica Vol. 24,1,1,19,0.0086,0.5429,36.1905,0.0159,0.015
+Tópicos Avançados em Romance Brasileiro Vol. 3,Introdução a Inteligência Artificial Vol. 2,1,1,19,0.0086,0.5588,36.1592,0.0155,0.0155
+Introdução a Inteligência Artificial Vol. 2,Tópicos Avançados em Romance Brasileiro Vol. 3,1,1,19,0.0086,0.5588,36.1592,0.0155,0.0155
+Tópicos Avançados em Finanças Pessoais Vol. 27,Crônicas de Direito Civil Vol. 28,1,1,17,0.0077,0.4595,36.1004,0.0168,0.0127
+Crônicas de Direito Civil Vol. 28,Tópicos Avançados em Finanças Pessoais Vol. 27,1,1,17,0.0077,0.6071,36.1004,0.0127,0.0168
+Crônicas de Ficção Científica Vol. 94 + Histórias de Fantasia Vol. 95,Fundamentos de Administração Vol. 96,2,1,9,0.0041,0.4091,36.0,0.01,0.0114
+Fundamentos de Administração Vol. 96,Crônicas de Ficção Científica Vol. 94 + Histórias de Fantasia Vol. 95,1,2,9,0.0041,0.36,36.0,0.0114,0.01
+Guia Prático de Literatura Infantil Vol. 109,Introdução a Engenharia de Software Vol. 110,1,1,21,0.0095,0.6364,35.8974,0.015,0.0177
+Introdução a Engenharia de Software Vol. 110,Guia Prático de Literatura Infantil Vol. 109,1,1,21,0.0095,0.5385,35.8974,0.0177,0.015
+Introdução a Administração Vol. 86,Guia Prático de Fantasia Vol. 85,1,1,24,0.0109,0.6667,35.7724,0.0164,0.0186
+Guia Prático de Fantasia Vol. 85,Introdução a Administração Vol. 86,1,1,24,0.0109,0.5854,35.7724,0.0186,0.0164
+Guia Prático de Fantasia Vol. 115,Fundamentos de Ficção Científica Vol. 114,1,1,18,0.0082,0.6429,35.3571,0.0127,0.0182
+Fundamentos de Ficção Científica Vol. 114,Guia Prático de Fantasia Vol. 115,1,1,18,0.0082,0.45,35.3571,0.0182,0.0127
+Fundamentos de Administração Vol. 36,Guia Prático de Finanças Pessoais Vol. 37,1,1,14,0.0064,0.56,35.2,0.0114,0.0159
+Guia Prático de Finanças Pessoais Vol. 37,Fundamentos de Administração Vol. 36,1,1,14,0.0064,0.4,35.2,0.0159,0.0114
+Tópicos Avançados em Banco de Dados Vol. 21,Introdução a Engenharia de Software Vol. 20,1,1,20,0.0091,0.5714,34.9206,0.0159,0.0164
+Guia Prático de Literatura Infantil Vol. 109,Fundamentos de Direito Civil Vol. 108,1,1,11,0.005,0.3333,34.9206,0.015,0.0095
+Crônicas de Administração Vol. 46 + Tópicos Avançados em Fantasia Vol. 45,Histórias de Finanças Pessoais Vol. 47,2,1,12,0.0055,0.6667,34.9206,0.0082,0.0191
+Crônicas de Inteligência Artificial Vol. 82 + Tópicos Avançados em Banco de Dados Vol. 81,Histórias de Romance Brasileiro Vol. 83,2,1,10,0.0045,0.6667,34.9206,0.0068,0.0191
+Introdução a Engenharia de Software Vol. 20,Tópicos Avançados em Banco de Dados Vol. 21,1,1,20,0.0091,0.5556,34.9206,0.0164,0.0159
+Fundamentos de Direito Civil Vol. 108,Guia Prático de Literatura Infantil Vol. 109,1,1,11,0.005,0.5238,34.9206,0.0095,0.015
+Tópicos Avançados em Romance Brasileiro Vol. 3,Crônicas de Ficção Científica Vol. 4,1,1,21,0.0095,0.6176,34.8416,0.0155,0.0177
+Crônicas de Ficção Científica Vol. 4,Tópicos Avançados em Romance Brasileiro Vol. 3,1,1,21,0.0095,0.5385,34.8416,0.0177,0.0155
+Guia Prático de Literatura Infantil Vol. 49,Introdução a Engenharia de Software Vol. 50,1,1,21,0.0095,0.6562,34.375,0.0145,0.0191
+Crônicas de Administração Vol. 16,Histórias de Finanças Pessoais Vol. 17,1,1,14,0.0064,0.5,34.375,0.0127,0.0145
+Introdução a Engenharia de Software Vol. 50,Guia Prático de Literatura Infantil Vol. 49,1,1,21,0.0095,0.5,34.375,0.0191,0.0145
+Histórias de Finanças Pessoais Vol. 17,Crônicas de Administração Vol. 16,1,1,14,0.0064,0.4375,34.375,0.0145,0.0127
+Crônicas de Inteligência Artificial Vol. 112,Histórias de Romance Brasileiro Vol. 113,1,1,20,0.0091,0.6061,34.188,0.015,0.0177
+Histórias de Romance Brasileiro Vol. 113,Crônicas de Inteligência Artificial Vol. 112,1,1,20,0.0091,0.5128,34.188,0.0177,0.015
+Histórias de Fantasia Vol. 5,Crônicas de Ficção Científica Vol. 4,1,1,23,0.0105,0.6053,34.143,0.0173,0.0177
+Tópicos Avançados em Literatura Infantil Vol. 9,Introdução a Direito Civil Vol. 8,1,1,23,0.0105,0.6053,34.143,0.0173,0.0177
+Crônicas de Ficção Científica Vol. 4,Histórias de Fantasia Vol. 5,1,1,23,0.0105,0.5897,34.143,0.0177,0.0173
+Introdução a Direito Civil Vol. 8,Tópicos Avançados em Literatura Infantil Vol. 9,1,1,23,0.0105,0.5897,34.143,0.0177,0.0173
+Introdução a Engenharia de Software Vol. 80,Guia Prático de Literatura Infantil Vol. 79,1,1,28,0.0127,0.6667,34.1085,0.0191,0.0195
+Guia Prático de Literatura Infantil Vol. 79,Introdução a Engenharia de Software Vol. 80,1,1,28,0.0127,0.6512,34.1085,0.0195,0.0191
+Introdução a Inteligência Artificial Vol. 92,Guia Prático de Banco de Dados Vol. 91,1,1,17,0.0077,0.5667,33.6937,0.0136,0.0168
+Guia Prático de Banco de Dados Vol. 91,Introdução a Inteligência Artificial Vol. 92,1,1,17,0.0077,0.4595,33.6937,0.0168,0.0136
+Guia Prático de Banco de Dados Vol. 61,Fundamentos de Engenharia de Software Vol. 60,1,1,23,0.0105,0.6389,33.4656,0.0164,0.0191
+Fundamentos de Engenharia de Software Vol. 60,Guia Prático de Banco de Dados Vol. 61,1,1,23,0.0105,0.5476,33.4656,0.0191,0.0164
+Tópicos Avançados em Finanças Pessoais Vol. 117,Crônicas de Direito Civil Vol. 118,1,1,23,0.0105,0.6216,33.3553,0.0168,0.0186
+Crônicas de Direito Civil Vol. 118,Tópicos Avançados em Finanças Pessoais Vol. 117,1,1,23,0.0105,0.561,33.3553,0.0186,0.0168
+Introdução a Inteligência Artificial Vol. 2,Guia Prático de Banco de Dados Vol. 1,1,1,19,0.0086,0.5588,33.2273,0.0155,0.0168
+Guia Prático de Banco de Dados Vol. 1,Introdução a Inteligência Artificial Vol. 2,1,1,19,0.0086,0.5135,33.2273,0.0168,0.0155
+Introdução a Administração Vol. 116,Tópicos Avançados em Finanças Pessoais Vol. 117,1,1,20,0.0091,0.5556,33.033,0.0164,0.0168
+Tópicos Avançados em Finanças Pessoais Vol. 117,Introdução a Administração Vol. 116,1,1,20,0.0091,0.5405,33.033,0.0168,0.0164
+Histórias de Literatura Infantil Vol. 29,Fundamentos de Engenharia de Software Vol. 30,1,1,24,0.0109,0.6,33.0,0.0182,0.0182
+Fundamentos de Engenharia de Software Vol. 30,Histórias de Literatura Infantil Vol. 29,1,1,24,0.0109,0.6,33.0,0.0182,0.0182
+Crônicas de Administração Vol. 76,Tópicos Avançados em Fantasia Vol. 75,1,1,13,0.0059,0.4643,32.9493,0.0127,0.0141
+Tópicos Avançados em Fantasia Vol. 75,Crônicas de Administração Vol. 76,1,1,13,0.0059,0.4194,32.9493,0.0141,0.0127
+Crônicas de Ficção Científica Vol. 64,Tópicos Avançados em Romance Brasileiro Vol. 63,1,1,14,0.0064,0.3889,32.906,0.0164,0.0118
+Tópicos Avançados em Romance Brasileiro Vol. 63,Crônicas de Ficção Científica Vol. 64,1,1,14,0.0064,0.5385,32.906,0.0118,0.0164
+Crônicas de Administração Vol. 106,Tópicos Avançados em Fantasia Vol. 105,1,1,18,0.0082,0.5455,32.4324,0.015,0.0168
+Tópicos Avançados em Fantasia Vol. 105,Crônicas de Administração Vol. 106,1,1,18,0.0082,0.4865,32.4324,0.0168,0.015
+Histórias de Banco de Dados Vol. 101,Crônicas de Engenharia de Software Vol. 100,1,1,17,0.0077,0.5152,32.381,0.015,0.0159
+Crônicas de Engenharia de Software Vol. 100,Histórias de Banco de Dados Vol. 101,1,1,17,0.0077,0.4857,32.381,0.0159,0.015
+Introdução a Inteligência Artificial Vol. 62,Guia Prático de Banco de Dados Vol. 61,1,1,18,0.0082,0.5294,32.3529,0.0155,0.0164
+Guia Prático de Banco de Dados Vol. 61,Introdução a Inteligência Artificial Vol. 62,1,1,18,0.0082,0.5,32.3529,0.0164,0.0155
+Histórias de Romance Brasileiro Vol. 53,Crônicas de Inteligência Artificial Vol. 52,1,1,22,0.01,0.6286,32.1595,0.0159,0.0195
+Crônicas de Inteligência Artificial Vol. 52,Histórias de Romance Brasileiro Vol. 53,1,1,22,0.01,0.5116,32.1595,0.0195,0.0159
+Tópicos Avançados em Romance Brasileiro Vol. 93,Crônicas de Ficção Científica Vol. 94,1,1,21,0.0095,0.5833,32.0833,0.0164,0.0182
+Crônicas de Ficção Científica Vol. 94,Tópicos Avançados em Romance Brasileiro Vol. 93,1,1,21,0.0095,0.525,32.0833,0.0182,0.0164
+Introdução a Engenharia de Software Vol. 110,Tópicos Avançados em Banco de Dados Vol. 111,1,1,21,0.0095,0.5385,32.0166,0.0177,0.0168
+Tópicos Avançados em Banco de Dados Vol. 111,Introdução a Engenharia de Software Vol. 110,1,1,21,0.0095,0.5676,32.0166,0.0168,0.0177
+Introdução a Administração Vol. 26,Tópicos Avançados em Finanças Pessoais Vol. 27,1,1,15,0.0068,0.5357,31.8533,0.0127,0.0168
+Tópicos Avançados em Finanças Pessoais Vol. 27,Introdução a Administração Vol. 26,1,1,15,0.0068,0.4054,31.8533,0.0168,0.0127
+Crônicas de Inteligência Artificial Vol. 82 + Histórias de Romance Brasileiro Vol. 83,Tópicos Avançados em Banco de Dados Vol. 81,2,1,10,0.0045,0.4762,31.746,0.0095,0.015
+Tópicos Avançados em Banco de Dados Vol. 81,Crônicas de Inteligência Artificial Vol. 82 + Histórias de Romance Brasileiro Vol. 83,1,2,10,0.0045,0.303,31.746,0.015,0.0095
+Fundamentos de Ficção Científica Vol. 84,Guia Prático de Fantasia Vol. 85,1,1,23,0.0105,0.5897,31.6448,0.0177,0.0186
+Guia Prático de Fantasia Vol. 85,Fundamentos de Ficção Científica Vol. 84,1,1,23,0.0105,0.561,31.6448,0.0186,0.0177
+Crônicas de Ficção Científica Vol. 34,Histórias de Fantasia Vol. 35,1,1,17,0.0077,0.4722,31.4815,0.0164,0.015
+Histórias de Fantasia Vol. 35,Crônicas de Ficção Científica Vol. 34,1,1,17,0.0077,0.5152,31.4815,0.015,0.0164
+Histórias de Literatura Infantil Vol. 89,Fundamentos de Engenharia de Software Vol. 90,1,1,24,0.0109,0.5854,31.4099,0.0186,0.0186
+Fundamentos de Engenharia de Software Vol. 90,Histórias de Literatura Infantil Vol. 89,1,1,24,0.0109,0.5854,31.4099,0.0186,0.0186
+Introdução a Ficção Científica Vol. 14,Tópicos Avançados em Fantasia Vol. 15,1,1,14,0.0064,0.4828,31.2373,0.0132,0.0155
+Tópicos Avançados em Fantasia Vol. 15,Introdução a Ficção Científica Vol. 14,1,1,14,0.0064,0.4118,31.2373,0.0155,0.0132
+Crônicas de Administração Vol. 46,Histórias de Finanças Pessoais Vol. 47,1,1,22,0.01,0.5946,31.1454,0.0168,0.0191
+Histórias de Finanças Pessoais Vol. 47,Crônicas de Administração Vol. 46,1,1,22,0.01,0.5238,31.1454,0.0191,0.0168
+Introdução a Direito Civil Vol. 98 + Tópicos Avançados em Literatura Infantil Vol. 99,Guia Prático de Finanças Pessoais Vol. 97,2,1,9,0.0041,0.45,30.9375,0.0091,0.0145
+Tópicos Avançados em Banco de Dados Vol. 51,Introdução a Engenharia de Software Vol. 50,1,1,20,0.0091,0.5882,30.8123,0.0155,0.0191
+Introdução a Engenharia de Software Vol. 50,Tópicos Avançados em Banco de Dados Vol. 51,1,1,20,0.0091,0.4762,30.8123,0.0191,0.0155
+Crônicas de Direito Civil Vol. 58,Histórias de Literatura Infantil Vol. 59,1,1,22,0.01,0.6111,30.5556,0.0164,0.02
+Crônicas de Inteligência Artificial Vol. 82,Histórias de Romance Brasileiro Vol. 83,1,1,21,0.0095,0.5833,30.5556,0.0164,0.0191
+Histórias de Literatura Infantil Vol. 59,Crônicas de Direito Civil Vol. 58,1,1,22,0.01,0.5,30.5556,0.02,0.0164
+Histórias de Romance Brasileiro Vol. 83,Crônicas de Inteligência Artificial Vol. 82,1,1,21,0.0095,0.5,30.5556,0.0191,0.0164
+Crônicas de Inteligência Artificial Vol. 22,Histórias de Romance Brasileiro Vol. 23,1,1,16,0.0073,0.4848,30.4762,0.015,0.0159
+Histórias de Romance Brasileiro Vol. 23,Crônicas de Inteligência Artificial Vol. 22,1,1,16,0.0073,0.4571,30.4762,0.0159,0.015
+Fundamentos de Engenharia de Software Vol. 90,Guia Prático de Banco de Dados Vol. 91,1,1,21,0.0095,0.5122,30.4548,0.0186,0.0168
+Guia Prático de Banco de Dados Vol. 91,Fundamentos de Engenharia de Software Vol. 90,1,1,21,0.0095,0.5676,30.4548,0.0168,0.0186
+Fundamentos de Administração Vol. 96,Guia Prático de Finanças Pessoais Vol. 97,1,1,11,0.005,0.44,30.25,0.0114,0.0145
+Guia Prático de Finanças Pessoais Vol. 97,Fundamentos de Administração Vol. 96,1,1,11,0.005,0.3438,30.25,0.0145,0.0114
+Introdução a Direito Civil Vol. 8,Guia Prático de Finanças Pessoais Vol. 7,1,1,24,0.0109,0.6154,30.0855,0.0177,0.0205
+Guia Prático de Finanças Pessoais Vol. 7,Introdução a Direito Civil Vol. 8,1,1,24,0.0109,0.5333,30.0855,0.0205,0.0177
+Introdução a Direito Civil Vol. 98,Tópicos Avançados em Literatura Infantil Vol. 99,1,1,20,0.0091,0.5714,29.932,0.0159,0.0191
+Tópicos Avançados em Literatura Infantil Vol. 99,Introdução a Direito Civil Vol. 98,1,1,20,0.0091,0.4762,29.932,0.0191,0.0159
+Tópicos Avançados em Literatura Infantil Vol. 69,Introdução a Direito Civil Vol. 68,1,1,18,0.0082,0.5294,29.8643,0.0155,0.0177
+Introdução a Direito Civil Vol. 68,Tópicos Avançados em Literatura Infantil Vol. 69,1,1,18,0.0082,0.4615,29.8643,0.0177,0.0155
+Introdução a Ficção Científica Vol. 44,Guia Prático de Romance Brasileiro Vol. 43,1,1,18,0.0082,0.5,29.7297,0.0164,0.0168
+Guia Prático de Romance Brasileiro Vol. 43,Introdução a Ficção Científica Vol. 44,1,1,18,0.0082,0.4865,29.7297,0.0168,0.0164
+Histórias de Romance Brasileiro Vol. 113,Fundamentos de Ficção Científica Vol. 114,1,1,21,0.0095,0.5385,29.6154,0.0177,0.0182
+Fundamentos de Ficção Científica Vol. 114,Histórias de Romance Brasileiro Vol. 113,1,1,21,0.0095,0.525,29.6154,0.0182,0.0177
+Introdução a Administração Vol. 116 + Tópicos Avançados em Finanças Pessoais Vol. 117,Crônicas de Direito Civil Vol. 118,2,1,11,0.005,0.55,29.5122,0.0091,0.0186
+Fundamentos de Administração Vol. 36,Histórias de Fantasia Vol. 35,1,1,11,0.005,0.44,29.3333,0.0114,0.015
+Histórias de Fantasia Vol. 35,Fundamentos de Administração Vol. 36,1,1,11,0.005,0.3333,29.3333,0.015,0.0114
+Crônicas de Direito Civil Vol. 118 + Tópicos Avançados em Finanças Pessoais Vol. 117,Introdução a Administração Vol. 116,2,1,11,0.005,0.4783,29.2271,0.0105,0.0164
+Introdução a Administração Vol. 116,Crônicas de Direito Civil Vol. 118 + Tópicos Avançados em Finanças Pessoais Vol. 117,1,2,11,0.005,0.3056,29.2271,0.0164,0.0105
+Introdução a Ficção Científica Vol. 44,Tópicos Avançados em Fantasia Vol. 45,1,1,21,0.0095,0.5833,29.1667,0.0164,0.02
+Tópicos Avançados em Fantasia Vol. 45,Introdução a Ficção Científica Vol. 44,1,1,21,0.0095,0.4773,29.1667,0.02,0.0164
+Histórias de Literatura Infantil Vol. 119,Crônicas de Direito Civil Vol. 118,1,1,19,0.0086,0.5429,29.1289,0.0159,0.0186
+Histórias de Literatura Infantil Vol. 119,Fundamentos de Engenharia de Software Vol. 120,1,1,19,0.0086,0.5429,29.1289,0.0159,0.0186
+Crônicas de Direito Civil Vol. 118,Histórias de Literatura Infantil Vol. 119,1,1,19,0.0086,0.4634,29.1289,0.0186,0.0159
+Fundamentos de Engenharia de Software Vol. 120,Histórias de Literatura Infantil Vol. 119,1,1,19,0.0086,0.4634,29.1289,0.0186,0.0159
+Crônicas de Ficção Científica Vol. 34,Tópicos Avançados em Romance Brasileiro Vol. 33,1,1,20,0.0091,0.5556,29.1005,0.0164,0.0191
+Tópicos Avançados em Romance Brasileiro Vol. 33,Crônicas de Ficção Científica Vol. 34,1,1,20,0.0091,0.4762,29.1005,0.0191,0.0164
+Crônicas de Direito Civil Vol. 88,Histórias de Literatura Infantil Vol. 89,1,1,21,0.0095,0.5385,28.8931,0.0177,0.0186
+Histórias de Literatura Infantil Vol. 89,Crônicas de Direito Civil Vol. 88,1,1,21,0.0095,0.5122,28.8931,0.0186,0.0177
+Crônicas de Inteligência Artificial Vol. 112,Tópicos Avançados em Banco de Dados Vol. 111,1,1,16,0.0073,0.4848,28.8288,0.015,0.0168
+Tópicos Avançados em Banco de Dados Vol. 111,Crônicas de Inteligência Artificial Vol. 112,1,1,16,0.0073,0.4324,28.8288,0.0168,0.015
+Introdução a Engenharia de Software Vol. 80 + Tópicos Avançados em Banco de Dados Vol. 81,Guia Prático de Literatura Infantil Vol. 79,2,1,9,0.0041,0.5625,28.7791,0.0073,0.0195
+Introdução a Administração Vol. 56,Tópicos Avançados em Finanças Pessoais Vol. 57,1,1,21,0.0095,0.6,28.6957,0.0159,0.0209
+Tópicos Avançados em Finanças Pessoais Vol. 57,Introdução a Administração Vol. 56,1,1,21,0.0095,0.4565,28.6957,0.0209,0.0159
+Crônicas de Inteligência Artificial Vol. 22,Tópicos Avançados em Banco de Dados Vol. 21,1,1,15,0.0068,0.4545,28.5714,0.015,0.0159
+Tópicos Avançados em Banco de Dados Vol. 21,Crônicas de Inteligência Artificial Vol. 22,1,1,15,0.0068,0.4286,28.5714,0.0159,0.015
+Crônicas de Direito Civil Vol. 58 + Tópicos Avançados em Finanças Pessoais Vol. 57,Histórias de Literatura Infantil Vol. 59,2,1,12,0.0055,0.5714,28.5714,0.0095,0.02
+Introdução a Engenharia de Software Vol. 110 + Tópicos Avançados em Banco de Dados Vol. 111,Guia Prático de Literatura Infantil Vol. 109,2,1,9,0.0041,0.4286,28.5714,0.0095,0.015
+Histórias de Finanças Pessoais Vol. 17,Fundamentos de Direito Civil Vol. 18,1,1,17,0.0077,0.5312,28.5061,0.0145,0.0186
+Guia Prático de Literatura Infantil Vol. 49,Fundamentos de Direito Civil Vol. 48,1,1,17,0.0077,0.5312,28.5061,0.0145,0.0186
+Fundamentos de Direito Civil Vol. 18,Histórias de Finanças Pessoais Vol. 17,1,1,17,0.0077,0.4146,28.5061,0.0186,0.0145
+Fundamentos de Direito Civil Vol. 48,Guia Prático de Literatura Infantil Vol. 49,1,1,17,0.0077,0.4146,28.5061,0.0186,0.0145
+Guia Prático de Finanças Pessoais Vol. 37 + Introdução a Direito Civil Vol. 38,Tópicos Avançados em Literatura Infantil Vol. 39,2,1,11,0.005,0.4783,28.4371,0.0105,0.0168
+Tópicos Avançados em Literatura Infantil Vol. 69,Crônicas de Engenharia de Software Vol. 70,1,1,17,0.0077,0.5,28.2051,0.0155,0.0177
+Crônicas de Engenharia de Software Vol. 70,Tópicos Avançados em Literatura Infantil Vol. 69,1,1,17,0.0077,0.4359,28.2051,0.0177,0.0155
+Histórias de Banco de Dados Vol. 11,Crônicas de Engenharia de Software Vol. 10,1,1,21,0.0095,0.5122,28.1707,0.0186,0.0182
+Crônicas de Engenharia de Software Vol. 10,Histórias de Banco de Dados Vol. 11,1,1,21,0.0095,0.525,28.1707,0.0182,0.0186
+Fundamentos de Direito Civil Vol. 48,Histórias de Finanças Pessoais Vol. 47,1,1,22,0.01,0.5366,28.1069,0.0186,0.0191
+Histórias de Finanças Pessoais Vol. 47,Fundamentos de Direito Civil Vol. 48,1,1,22,0.01,0.5238,28.1069,0.0191,0.0186
+Tópicos Avançados em Literatura Infantil Vol. 39,Introdução a Direito Civil Vol. 38,1,1,17,0.0077,0.4595,28.0781,0.0168,0.0164
+Introdução a Direito Civil Vol. 38,Tópicos Avançados em Literatura Infantil Vol. 39,1,1,17,0.0077,0.4722,28.0781,0.0164,0.0168
+Crônicas de Direito Civil Vol. 58,Tópicos Avançados em Finanças Pessoais Vol. 57,1,1,21,0.0095,0.5833,27.8986,0.0164,0.0209
+Tópicos Avançados em Finanças Pessoais Vol. 57,Crônicas de Direito Civil Vol. 58,1,1,21,0.0095,0.4565,27.8986,0.0209,0.0164
+Tópicos Avançados em Banco de Dados Vol. 81,Crônicas de Inteligência Artificial Vol. 82,1,1,15,0.0068,0.4545,27.7778,0.015,0.0164
+Guia Prático de Romance Brasileiro Vol. 13,Fundamentos de Inteligência Artificial Vol. 12,1,1,15,0.0068,0.4545,27.7778,0.015,0.0164
+Crônicas de Inteligência Artificial Vol. 82,Tópicos Avançados em Banco de Dados Vol. 81,1,1,15,0.0068,0.4167,27.7778,0.0164,0.015
+Fundamentos de Inteligência Artificial Vol. 12,Guia Prático de Romance Brasileiro Vol. 13,1,1,15,0.0068,0.4167,27.7778,0.0164,0.015
+Introdução a Ficção Científica Vol. 14,Guia Prático de Romance Brasileiro Vol. 13,1,1,12,0.0055,0.4138,27.5862,0.0132,0.015
+Guia Prático de Romance Brasileiro Vol. 13,Introdução a Ficção Científica Vol. 14,1,1,12,0.0055,0.3636,27.5862,0.015,0.0132
+Guia Prático de Literatura Infantil Vol. 19,Introdução a Engenharia de Software Vol. 20,1,1,18,0.0082,0.45,27.5,0.0182,0.0164
+Introdução a Engenharia de Software Vol. 20,Guia Prático de Literatura Infantil Vol. 19,1,1,18,0.0082,0.5,27.5,0.0164,0.0182
+Crônicas de Administração Vol. 46 + Histórias de Finanças Pessoais Vol. 47,Tópicos Avançados em Fantasia Vol. 45,2,1,12,0.0055,0.5455,27.2727,0.01,0.02
+Crônicas de Inteligência Artificial Vol. 52,Tópicos Avançados em Banco de Dados Vol. 51,1,1,18,0.0082,0.4186,27.0862,0.0195,0.0155
+Tópicos Avançados em Banco de Dados Vol. 51,Crônicas de Inteligência Artificial Vol. 52,1,1,18,0.0082,0.5294,27.0862,0.0155,0.0195
+Crônicas de Engenharia de Software Vol. 40,Tópicos Avançados em Literatura Infantil Vol. 39,1,1,20,0.0091,0.4545,27.027,0.02,0.0168
+Tópicos Avançados em Literatura Infantil Vol. 39,Crônicas de Engenharia de Software Vol. 40,1,1,20,0.0091,0.5405,27.027,0.0168,0.02
+Crônicas de Engenharia de Software Vol. 100,Tópicos Avançados em Literatura Infantil Vol. 99,1,1,18,0.0082,0.5143,26.9388,0.0159,0.0191
+Tópicos Avançados em Literatura Infantil Vol. 99,Crônicas de Engenharia de Software Vol. 100,1,1,18,0.0082,0.4286,26.9388,0.0191,0.0159
+Introdução a Administração Vol. 56 + Tópicos Avançados em Finanças Pessoais Vol. 57,Guia Prático de Fantasia Vol. 55,2,1,9,0.0041,0.4286,26.9388,0.0095,0.0159
+Fundamentos de Administração Vol. 6,Guia Prático de Finanças Pessoais Vol. 7,1,1,22,0.01,0.55,26.8889,0.0182,0.0205
+Guia Prático de Finanças Pessoais Vol. 7,Fundamentos de Administração Vol. 6,1,1,22,0.01,0.4889,26.8889,0.0205,0.0182
+Guia Prático de Literatura Infantil Vol. 19,Fundamentos de Direito Civil Vol. 18,1,1,20,0.0091,0.5,26.8293,0.0182,0.0186
+Fundamentos de Direito Civil Vol. 18,Guia Prático de Literatura Infantil Vol. 19,1,1,20,0.0091,0.4878,26.8293,0.0186,0.0182
+Guia Prático de Romance Brasileiro Vol. 103,Introdução a Ficção Científica Vol. 104,1,1,18,0.0082,0.4865,26.7568,0.0168,0.0182
+Introdução a Ficção Científica Vol. 104,Guia Prático de Romance Brasileiro Vol. 103,1,1,18,0.0082,0.45,26.7568,0.0182,0.0168
+Guia Prático de Finanças Pessoais Vol. 7 + Introdução a Direito Civil Vol. 8,Tópicos Avançados em Literatura Infantil Vol. 9,2,1,11,0.005,0.4583,26.5351,0.0109,0.0173
+Introdução a Inteligência Artificial Vol. 92,Tópicos Avançados em Romance Brasileiro Vol. 93,1,1,13,0.0059,0.4333,26.4815,0.0136,0.0164
+Tópicos Avançados em Romance Brasileiro Vol. 93,Introdução a Inteligência Artificial Vol. 92,1,1,13,0.0059,0.3611,26.4815,0.0164,0.0136
+Guia Prático de Banco de Dados Vol. 31,Fundamentos de Engenharia de Software Vol. 30,1,1,21,0.0095,0.4773,26.25,0.02,0.0182
+Fundamentos de Engenharia de Software Vol. 30,Guia Prático de Banco de Dados Vol. 31,1,1,21,0.0095,0.525,26.25,0.0182,0.02
+Guia Prático de Banco de Dados Vol. 61 + Introdução a Inteligência Artificial Vol. 62,Fundamentos de Engenharia de Software Vol. 60,2,1,9,0.0041,0.5,26.1905,0.0082,0.0191
+Fundamentos de Engenharia de Software Vol. 60 + Histórias de Literatura Infantil Vol. 59,Guia Prático de Banco de Dados Vol. 61,2,1,9,0.0041,0.4286,26.1905,0.0095,0.0164
+Guia Prático de Banco de Dados Vol. 1,Fundamentos de Engenharia de Software Vol. 120,1,1,18,0.0082,0.4865,26.1042,0.0168,0.0186
+Fundamentos de Engenharia de Software Vol. 120,Guia Prático de Banco de Dados Vol. 1,1,1,18,0.0082,0.439,26.1042,0.0186,0.0168
+Crônicas de Direito Civil Vol. 58 + Histórias de Literatura Infantil Vol. 59,Tópicos Avançados em Finanças Pessoais Vol. 57,2,1,12,0.0055,0.5455,26.087,0.01,0.0209
+Crônicas de Engenharia de Software Vol. 10,Tópicos Avançados em Literatura Infantil Vol. 9,1,1,18,0.0082,0.45,26.0526,0.0182,0.0173
+Tópicos Avançados em Literatura Infantil Vol. 9,Crônicas de Engenharia de Software Vol. 10,1,1,18,0.0082,0.4737,26.0526,0.0173,0.0182
+Guia Prático de Fantasia Vol. 25,Fundamentos de Ficção Científica Vol. 24,1,1,12,0.0055,0.3871,25.8065,0.0141,0.015
+Fundamentos de Ficção Científica Vol. 24,Guia Prático de Fantasia Vol. 25,1,1,12,0.0055,0.3636,25.8065,0.015,0.0141
+Histórias de Banco de Dados Vol. 41,Crônicas de Engenharia de Software Vol. 40,1,1,22,0.01,0.5116,25.5814,0.0195,0.02
+Crônicas de Engenharia de Software Vol. 40,Histórias de Banco de Dados Vol. 41,1,1,22,0.01,0.5,25.5814,0.02,0.0195
+Guia Prático de Literatura Infantil Vol. 109 + Introdução a Engenharia de Software Vol. 110,Tópicos Avançados em Banco de Dados Vol. 111,2,1,9,0.0041,0.4286,25.4826,0.0095,0.0168
+Introdução a Ficção Científica Vol. 44 + Tópicos Avançados em Fantasia Vol. 45,Guia Prático de Romance Brasileiro Vol. 43,2,1,9,0.0041,0.4286,25.4826,0.0095,0.0168
+Fundamentos de Administração Vol. 66,Guia Prático de Finanças Pessoais Vol. 67,1,1,25,0.0114,0.5435,25.4394,0.0209,0.0214
+Guia Prático de Finanças Pessoais Vol. 67,Fundamentos de Administração Vol. 66,1,1,25,0.0114,0.5319,25.4394,0.0214,0.0209
+Introdução a Ficção Científica Vol. 74,Guia Prático de Romance Brasileiro Vol. 73,1,1,17,0.0077,0.5312,25.4076,0.0145,0.0209
+Guia Prático de Romance Brasileiro Vol. 73,Introdução a Ficção Científica Vol. 74,1,1,17,0.0077,0.3696,25.4076,0.0209,0.0145
+Tópicos Avançados em Banco de Dados Vol. 81,Introdução a Engenharia de Software Vol. 80,1,1,16,0.0073,0.4848,25.3968,0.015,0.0191
+Introdução a Engenharia de Software Vol. 80,Tópicos Avançados em Banco de Dados Vol. 81,1,1,16,0.0073,0.381,25.3968,0.0191,0.015
+Histórias de Banco de Dados Vol. 71,Fundamentos de Inteligência Artificial Vol. 72,1,1,26,0.0118,0.5532,25.3546,0.0214,0.0218
+Fundamentos de Inteligência Artificial Vol. 72,Histórias de Banco de Dados Vol. 71,1,1,26,0.0118,0.5417,25.3546,0.0218,0.0214
+Fundamentos de Inteligência Artificial Vol. 12,Histórias de Banco de Dados Vol. 11,1,1,17,0.0077,0.4722,25.3388,0.0164,0.0186
+Histórias de Banco de Dados Vol. 11,Fundamentos de Inteligência Artificial Vol. 12,1,1,17,0.0077,0.4146,25.3388,0.0186,0.0164
+Fundamentos de Engenharia de Software Vol. 60 + Guia Prático de Banco de Dados Vol. 61,Introdução a Inteligência Artificial Vol. 62,2,1,9,0.0041,0.3913,25.3197,0.0105,0.0155
+Tópicos Avançados em Fantasia Vol. 105,Introdução a Ficção Científica Vol. 104,1,1,17,0.0077,0.4595,25.2703,0.0168,0.0182
+Introdução a Ficção Científica Vol. 104,Tópicos Avançados em Fantasia Vol. 105,1,1,17,0.0077,0.425,25.2703,0.0182,0.0168
+Fundamentos de Engenharia de Software Vol. 60,Histórias de Literatura Infantil Vol. 59,1,1,21,0.0095,0.5,25.0,0.0191,0.02
+Introdução a Inteligência Artificial Vol. 32,Guia Prático de Banco de Dados Vol. 31,1,1,22,0.01,0.5,25.0,0.02,0.02
+Guia Prático de Banco de Dados Vol. 31,Introdução a Inteligência Artificial Vol. 32,1,1,22,0.01,0.5,25.0,0.02,0.02
+Tópicos Avançados em Romance Brasileiro Vol. 33,Introdução a Inteligência Artificial Vol. 32,1,1,21,0.0095,0.5,25.0,0.0191,0.02
+Guia Prático de Romance Brasileiro Vol. 43 + Introdução a Ficção Científica Vol. 44,Tópicos Avançados em Fantasia Vol. 45,2,1,9,0.0041,0.5,25.0,0.0082,0.02
+Histórias de Literatura Infantil Vol. 59,Fundamentos de Engenharia de Software Vol. 60,1,1,21,0.0095,0.4773,25.0,0.02,0.0191
+Introdução a Inteligência Artificial Vol. 32,Tópicos Avançados em Romance Brasileiro Vol. 33,1,1,21,0.0095,0.4773,25.0,0.02,0.0191
+Fundamentos de Inteligência Artificial Vol. 42,Histórias de Banco de Dados Vol. 41,1,1,18,0.0082,0.4865,24.89,0.0168,0.0195
+Histórias de Banco de Dados Vol. 41,Fundamentos de Inteligência Artificial Vol. 42,1,1,18,0.0082,0.4186,24.89,0.0195,0.0168
+Guia Prático de Literatura Infantil Vol. 79,Fundamentos de Direito Civil Vol. 78,1,1,16,0.0073,0.3721,24.8062,0.0195,0.015
+Fundamentos de Direito Civil Vol. 78,Guia Prático de Literatura Infantil Vol. 79,1,1,16,0.0073,0.4848,24.8062,0.015,0.0195
+Fundamentos de Inteligência Artificial Vol. 102 + Guia Prático de Romance Brasileiro Vol. 103,Introdução a Ficção Científica Vol. 104,2,1,13,0.0059,0.4483,24.6552,0.0132,0.0182
+Introdução a Ficção Científica Vol. 104,Fundamentos de Inteligência Artificial Vol. 102 + Guia Prático de Romance Brasileiro Vol. 103,1,2,13,0.0059,0.325,24.6552,0.0182,0.0132
+Crônicas de Administração Vol. 46,Tópicos Avançados em Fantasia Vol. 45,1,1,18,0.0082,0.4865,24.3243,0.0168,0.02
+Tópicos Avançados em Fantasia Vol. 45,Crônicas de Administração Vol. 46,1,1,18,0.0082,0.4091,24.3243,0.02,0.0168
+Fundamentos de Ficção Científica Vol. 84,Histórias de Romance Brasileiro Vol. 83,1,1,18,0.0082,0.4615,24.1758,0.0177,0.0191
+Histórias de Romance Brasileiro Vol. 83,Fundamentos de Ficção Científica Vol. 84,1,1,18,0.0082,0.4286,24.1758,0.0191,0.0177
+Fundamentos de Ficção Científica Vol. 54,Guia Prático de Fantasia Vol. 55,1,1,10,0.0045,0.3846,24.1758,0.0118,0.0159
+Guia Prático de Fantasia Vol. 115,Introdução a Administração Vol. 116,1,1,11,0.005,0.3929,24.0079,0.0127,0.0164
+Introdução a Administração Vol. 116,Guia Prático de Fantasia Vol. 115,1,1,11,0.005,0.3056,24.0079,0.0164,0.0127
+Crônicas de Engenharia de Software Vol. 70,Histórias de Banco de Dados Vol. 71,1,1,20,0.0091,0.5128,24.0044,0.0177,0.0214
+Histórias de Banco de Dados Vol. 71,Crônicas de Engenharia de Software Vol. 70,1,1,20,0.0091,0.4255,24.0044,0.0214,0.0177
+Histórias de Fantasia Vol. 65,Fundamentos de Administração Vol. 66,1,1,23,0.0105,0.5,23.913,0.0209,0.0209
+Fundamentos de Administração Vol. 66,Histórias de Fantasia Vol. 65,1,1,23,0.0105,0.5,23.913,0.0209,0.0209
+Fundamentos de Engenharia de Software Vol. 30 + Guia Prático de Banco de Dados Vol. 31,Histórias de Literatura Infantil Vol. 29,2,1,9,0.0041,0.4286,23.5714,0.0095,0.0182
+Introdução a Direito Civil Vol. 8 + Tópicos Avançados em Literatura Infantil Vol. 9,Guia Prático de Finanças Pessoais Vol. 7,2,1,11,0.005,0.4783,23.3816,0.0105,0.0205
+Histórias de Banco de Dados Vol. 101,Fundamentos de Inteligência Artificial Vol. 102,1,1,15,0.0068,0.4545,23.2558,0.015,0.0195
+Fundamentos de Inteligência Artificial Vol. 102,Histórias de Banco de Dados Vol. 101,1,1,15,0.0068,0.3488,23.2558,0.0195,0.015
+Fundamentos de Administração Vol. 6 + Guia Prático de Finanças Pessoais Vol. 7,Introdução a Direito Civil Vol. 8,2,1,9,0.0041,0.4091,23.0769,0.01,0.0177
+Crônicas de Direito Civil Vol. 88 + Histórias de Literatura Infantil Vol. 89,Fundamentos de Engenharia de Software Vol. 90,2,1,9,0.0041,0.4286,22.9965,0.0095,0.0186
+Fundamentos de Engenharia de Software Vol. 90 + Guia Prático de Banco de Dados Vol. 91,Histórias de Literatura Infantil Vol. 89,2,1,9,0.0041,0.4286,22.9965,0.0095,0.0186
+Introdução a Direito Civil Vol. 68,Guia Prático de Finanças Pessoais Vol. 67,1,1,19,0.0086,0.4872,22.8041,0.0177,0.0214
+Guia Prático de Finanças Pessoais Vol. 67,Introdução a Direito Civil Vol. 68,1,1,19,0.0086,0.4043,22.8041,0.0214,0.0177
+Crônicas de Ficção Científica Vol. 64,Histórias de Fantasia Vol. 65,1,1,17,0.0077,0.4722,22.5845,0.0164,0.0209
+Histórias de Fantasia Vol. 65,Crônicas de Ficção Científica Vol. 64,1,1,17,0.0077,0.3696,22.5845,0.0209,0.0164
+Fundamentos de Inteligência Artificial Vol. 42,Guia Prático de Romance Brasileiro Vol. 43,1,1,14,0.0064,0.3784,22.4982,0.0168,0.0168
+Guia Prático de Romance Brasileiro Vol. 43,Fundamentos de Inteligência Artificial Vol. 42,1,1,14,0.0064,0.3784,22.4982,0.0168,0.0168
+Fundamentos de Engenharia de Software Vol. 90 + Histórias de Literatura Infantil Vol. 89,Guia Prático de Banco de Dados Vol. 91,2,1,9,0.0041,0.375,22.2973,0.0109,0.0168
+Histórias de Fantasia Vol. 5,Fundamentos de Administração Vol. 6,1,1,15,0.0068,0.3947,21.7105,0.0173,0.0182
+Fundamentos de Administração Vol. 6,Histórias de Fantasia Vol. 5,1,1,15,0.0068,0.375,21.7105,0.0182,0.0173
+Tópicos Avançados em Finanças Pessoais Vol. 87,Introdução a Administração Vol. 86,1,1,11,0.005,0.3548,21.6846,0.0141,0.0164
+Introdução a Administração Vol. 86,Tópicos Avançados em Finanças Pessoais Vol. 87,1,1,11,0.005,0.3056,21.6846,0.0164,0.0141
+Crônicas de Direito Civil Vol. 28,Histórias de Literatura Infantil Vol. 29,1,1,11,0.005,0.3929,21.6071,0.0127,0.0182
+Guia Prático de Literatura Infantil Vol. 79 + Introdução a Engenharia de Software Vol. 80,Tópicos Avançados em Banco de Dados Vol. 81,2,1,9,0.0041,0.3214,21.4286,0.0127,0.015
+Guia Prático de Finanças Pessoais Vol. 97 + Introdução a Direito Civil Vol. 98,Tópicos Avançados em Literatura Infantil Vol. 99,2,1,9,0.0041,0.4091,21.4286,0.01,0.0191
+Fundamentos de Engenharia de Software Vol. 90 + Histórias de Literatura Infantil Vol. 89,Crônicas de Direito Civil Vol. 88,2,1,9,0.0041,0.375,21.1538,0.0109,0.0177
+Guia Prático de Finanças Pessoais Vol. 7 + Introdução a Direito Civil Vol. 8,Fundamentos de Administração Vol. 6,2,1,9,0.0041,0.375,20.625,0.0109,0.0182
+Guia Prático de Fantasia Vol. 55 + Introdução a Administração Vol. 56,Tópicos Avançados em Finanças Pessoais Vol. 57,2,1,9,0.0041,0.4286,20.4969,0.0095,0.0209
+Fundamentos de Administração Vol. 66 + Histórias de Fantasia Vol. 65,Guia Prático de Finanças Pessoais Vol. 67,2,1,10,0.0045,0.4348,20.3515,0.0105,0.0214
+Fundamentos de Inteligência Artificial Vol. 72,Guia Prático de Romance Brasileiro Vol. 73,1,1,20,0.0091,0.4167,19.9275,0.0218,0.0209
+Guia Prático de Romance Brasileiro Vol. 73,Fundamentos de Inteligência Artificial Vol. 72,1,1,20,0.0091,0.4348,19.9275,0.0209,0.0218
+Fundamentos de Administração Vol. 96,Crônicas de Ficção Científica Vol. 94,1,1,9,0.0041,0.36,19.8,0.0114,0.0182
+Fundamentos de Engenharia de Software Vol. 60 + Guia Prático de Banco de Dados Vol. 61,Histórias de Literatura Infantil Vol. 59,2,1,9,0.0041,0.3913,19.5652,0.0105,0.02
+Fundamentos de Administração Vol. 66 + Guia Prático de Finanças Pessoais Vol. 67,Histórias de Fantasia Vol. 65,2,1,10,0.0045,0.4,19.1304,0.0114,0.0209
+Fundamentos de Engenharia de Software Vol. 30 + Histórias de Literatura Infantil Vol. 29,Guia Prático de Banco de Dados Vol. 31,2,1,9,0.0041,0.375,18.75,0.0109,0.02
+Guia Prático de Finanças Pessoais Vol. 37,Tópicos Avançados em Literatura Infantil Vol. 39,1,1,11,0.005,0.3143,18.6873,0.0159,0.0168
+Introdução a Ficção Científica Vol. 104,Fundamentos de Inteligência Artificial Vol. 102,1,1,13,0.0059,0.325,16.6279,0.0182,0.0195
+Fundamentos de Inteligência Artificial Vol. 102,Introdução a Ficção Científica Vol. 104,1,1,13,0.0059,0.3023,16.6279,0.0195,0.0182
+Introdução a Administração Vol. 116,Crônicas de Direito Civil Vol. 118,1,1,11,0.005,0.3056,16.3957,0.0164,0.0186
+Tópicos Avançados em Banco de Dados Vol. 81,Histórias de Romance Brasileiro Vol. 83,1,1,10,0.0045,0.303,15.873,0.015,0.0191

@@ -1,0 +1,67 @@
+RESUMO DA MINERAÇÃO - DW LIVRARIA
+
+[Base]
+Vendas (cestas): 2200
+Itens de venda: 4400
+Livros distintos vendidos: 120
+Itens por venda: 1 = 733, 2 = 734, 3 = 733
+Clientes na base RFM: 220
+
+[Apriori - livros]
+Suporte mínimo 0.004 | confiança mínima 0.3 | lift > 1
+Conjuntos frequentes: 280 | regras: 315 | regras 1 -> 1: 244
+Top 10 regras 1 -> 1 por lift:
+                               se_comprar                              entao_compra  vendas_com_a_regra  support  confidence    lift
+       Introdução a Direito Civil Vol. 98 Guia Prático de Finanças Pessoais Vol. 97                  22   0.0100      0.6286 43.2143
+Guia Prático de Finanças Pessoais Vol. 97        Introdução a Direito Civil Vol. 98                  22   0.0100      0.6875 43.2143
+            Histórias de Fantasia Vol. 95     Crônicas de Ficção Científica Vol. 94                  22   0.0100      0.7586 41.7241
+    Crônicas de Ficção Científica Vol. 94             Histórias de Fantasia Vol. 95                  22   0.0100      0.5500 41.7241
+   Histórias de Finanças Pessoais Vol. 77      Fundamentos de Direito Civil Vol. 78                  13   0.0059      0.6190 41.2698
+     Fundamentos de Direito Civil Vol. 78    Histórias de Finanças Pessoais Vol. 77                  13   0.0059      0.3939 41.2698
+  Histórias de Finanças Pessoais Vol. 107        Crônicas de Administração Vol. 106                  16   0.0073      0.6154 41.0256
+       Crônicas de Administração Vol. 106   Histórias de Finanças Pessoais Vol. 107                  16   0.0073      0.4848 41.0256
+       Introdução a Administração Vol. 26          Guia Prático de Fantasia Vol. 25                  16   0.0073      0.5714 40.5530
+         Guia Prático de Fantasia Vol. 25        Introdução a Administração Vol. 26                  16   0.0073      0.5161 40.5530
+
+[Apriori - categorias]
+Suporte mínimo 0.03 | confiança mínima 0.3 | lift > 1
+Conjuntos frequentes: 38 | regras: 45 | regras 1 -> 1: 20
+Regras 1 -> 1 por lift:
+             se_comprar            entao_compra  vendas_com_a_regra  support  confidence   lift
+          Direito Civil       Finanças Pessoais                 230   0.1045      0.5361 2.7366
+      Finanças Pessoais           Direito Civil                 230   0.1045      0.5336 2.7366
+          Administração       Finanças Pessoais                 201   0.0914      0.5063 2.5843
+      Finanças Pessoais           Administração                 201   0.0914      0.4664 2.5843
+          Administração                Fantasia                 199   0.0905      0.5013 2.5826
+               Fantasia           Administração                 199   0.0905      0.4660 2.5826
+      Ficção Científica                Fantasia                 211   0.0959      0.4953 2.5519
+               Fantasia       Ficção Científica                 211   0.0959      0.4941 2.5519
+     Romance Brasileiro       Ficção Científica                 214   0.0973      0.4842 2.5004
+      Ficção Científica      Romance Brasileiro                 214   0.0973      0.5023 2.5004
+     Romance Brasileiro Inteligência Artificial                 225   0.1023      0.5090 2.4832
+Inteligência Artificial      Romance Brasileiro                 225   0.1023      0.4989 2.4832
+    Literatura Infantil  Engenharia de Software                 249   0.1132      0.5425 2.4812
+ Engenharia de Software     Literatura Infantil                 249   0.1132      0.5177 2.4812
+          Direito Civil     Literatura Infantil                 215   0.0977      0.5012 2.4021
+    Literatura Infantil           Direito Civil                 215   0.0977      0.4684 2.4021
+         Banco de Dados  Engenharia de Software                 240   0.1091      0.5252 2.4020
+ Engenharia de Software          Banco de Dados                 240   0.1091      0.4990 2.4020
+Inteligência Artificial          Banco de Dados                 216   0.0982      0.4789 2.3056
+         Banco de Dados Inteligência Artificial                 216   0.0982      0.4726 2.3056
+
+[K-Means RFM]
+Variáveis: recencia_dias, frequencia, valor_total (padronizadas com StandardScaler)
+ k  inercia  silhueta
+ 2   389.10    0.3541
+ 3   280.19    0.3727
+ 4   212.22    0.3266
+ 5   174.21    0.3315
+ 6   153.95    0.2942
+ 7   136.99    0.2950
+ 8   123.03    0.2884
+k escolhido pela maior silhueta: 3
+
+                                      segmento  clientes  pct_clientes  recencia_media  frequencia_media  valor_medio  ticket_medio  pct_online_medio  pct_receita
+Melhores clientes (frequentes e de alto valor)        89         40.45           47.20             12.79      5504.03        431.81             15.25        53.37
+          Em risco (sem comprar há mais tempo)        25         11.36          210.84              8.68      3631.04        419.55             15.04         9.89
+       Regulares (frequência e valor medianos)       106         48.18           52.33              7.97      3181.89        406.03             15.21        36.74
