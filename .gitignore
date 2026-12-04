@@ -1,2 +1,5 @@
 # Saída de compilação do Maven
 target/
+
+# Cache do Python
+__pycache__/
